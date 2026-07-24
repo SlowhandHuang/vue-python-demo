@@ -1,0 +1,5317 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 462,
+  "totalBatches": 35,
+  "exportsByPath": {
+    ".opencode/packages/core/src/__tests__/change-classifier.test.ts": [],
+    ".opencode/packages/core/src/__tests__/config-schema.test.ts": [],
+    ".opencode/packages/core/src/__tests__/domain-normalize.test.ts": [],
+    ".opencode/packages/core/src/__tests__/domain-persistence.test.ts": [],
+    ".opencode/packages/core/src/__tests__/domain-types.test.ts": [],
+    ".opencode/packages/core/src/__tests__/embedding-search.test.ts": [],
+    ".opencode/packages/core/src/__tests__/fingerprint.test.ts": [],
+    ".opencode/packages/core/src/__tests__/framework-registry.test.ts": [],
+    ".opencode/packages/core/src/__tests__/graph-freshness-timeout.test.ts": [],
+    ".opencode/packages/core/src/__tests__/graph-freshness.integration.test.ts": [],
+    ".opencode/packages/core/src/__tests__/ignore-filter.test.ts": [],
+    ".opencode/packages/core/src/__tests__/ignore-generator.test.ts": [],
+    ".opencode/packages/core/src/__tests__/language-lesson.test.ts": [],
+    ".opencode/packages/core/src/__tests__/language-registry.test.ts": [],
+    ".opencode/packages/core/src/__tests__/layer-detector.test.ts": [],
+    ".opencode/packages/core/src/__tests__/normalize-graph.test.ts": [],
+    ".opencode/packages/core/src/__tests__/parsers.test.ts": [],
+    ".opencode/packages/core/src/__tests__/plugin-discovery.test.ts": [],
+    ".opencode/packages/core/src/__tests__/plugin-registry.test.ts": [],
+    ".opencode/packages/core/src/__tests__/schema.test.ts": [],
+    ".opencode/packages/core/src/__tests__/search.test.ts": [],
+    ".opencode/packages/core/src/__tests__/staleness.test.ts": [],
+    ".opencode/packages/core/src/__tests__/tour-generator.test.ts": [],
+    ".opencode/packages/core/src/analyzer/graph-builder.test.ts": [],
+    ".opencode/packages/core/src/analyzer/graph-builder.ts": [
+      "GraphBuilder"
+    ],
+    ".opencode/packages/core/src/analyzer/language-lesson.ts": [
+      "detectLanguageConcepts",
+      "getLanguageDisplayName",
+      "buildLanguageLessonPrompt",
+      "parseLanguageLessonResponse"
+    ],
+    ".opencode/packages/core/src/analyzer/layer-detector.ts": [
+      "detectLayers",
+      "buildLayerDetectionPrompt",
+      "parseLayerDetectionResponse",
+      "applyLLMLayers"
+    ],
+    ".opencode/packages/core/src/analyzer/llm-analyzer.test.ts": [],
+    ".opencode/packages/core/src/analyzer/llm-analyzer.ts": [
+      "buildFileAnalysisPrompt",
+      "buildProjectSummaryPrompt",
+      "parseFileAnalysisResponse",
+      "parseProjectSummaryResponse"
+    ],
+    ".opencode/packages/core/src/analyzer/normalize-graph.ts": [
+      "normalizeNodeId",
+      "normalizeComplexity",
+      "normalizeBatchOutput"
+    ],
+    ".opencode/packages/core/src/analyzer/tour-generator.ts": [
+      "buildTourGenerationPrompt",
+      "parseTourGenerationResponse",
+      "generateHeuristicTour"
+    ],
+    ".opencode/packages/core/src/change-classifier.ts": [
+      "classifyUpdate"
+    ],
+    ".opencode/packages/core/src/embedding-search.ts": [
+      "cosineSimilarity",
+      "SemanticSearchEngine"
+    ],
+    ".opencode/packages/core/src/figma/__tests__/api-source.test.ts": [],
+    ".opencode/packages/core/src/figma/__tests__/merge.test.ts": [],
+    ".opencode/packages/core/src/figma/__tests__/parse-document.test.ts": [],
+    ".opencode/packages/core/src/figma/__tests__/thumbnails.test.ts": [],
+    ".opencode/packages/core/src/figma/__tests__/tokens.test.ts": [],
+    ".opencode/packages/core/src/figma/index.ts": [
+      "parseFileKey",
+      "FigmaApiSource",
+      "FigmaSource",
+      "FigmaDocument",
+      "FigmaStyles",
+      "FigmaNode",
+      "parseDocument",
+      "extractTokens",
+      "applyScreenThumbnails",
+      "mergeDesignGraph",
+      "DesignAnalysis"
+    ],
+    ".opencode/packages/core/src/figma/merge.ts": [
+      "mergeDesignGraph"
+    ],
+    ".opencode/packages/core/src/figma/parse/parse-document.ts": [
+      "parseDocument"
+    ],
+    ".opencode/packages/core/src/figma/parse/tokens.ts": [
+      "extractTokens"
+    ],
+    ".opencode/packages/core/src/figma/source/api-source.ts": [
+      "parseFileKey",
+      "FigmaApiSource"
+    ],
+    ".opencode/packages/core/src/figma/source/types.ts": [],
+    ".opencode/packages/core/src/figma/thumbnails.ts": [
+      "applyScreenThumbnails"
+    ],
+    ".opencode/packages/core/src/fingerprint.ts": [
+      "contentHash",
+      "extractFileFingerprint",
+      "compareFingerprints",
+      "buildFingerprintStore",
+      "analyzeChanges"
+    ],
+    ".opencode/packages/core/src/ignore-filter.ts": [
+      "DEFAULT_IGNORE_PATTERNS",
+      "createIgnoreFilter"
+    ],
+    ".opencode/packages/core/src/ignore-generator.ts": [
+      "generateStarterIgnoreFile"
+    ],
+    ".opencode/packages/core/src/index.ts": [
+      "KnowledgeGraphSchema",
+      "validateGraph",
+      "sanitizeGraph",
+      "autoFixGraph",
+      "COMPLEXITY_ALIASES",
+      "DIRECTION_ALIASES",
+      "ValidationResult",
+      "GraphIssue",
+      "TreeSitterPlugin",
+      "LanguageExtractor",
+      "builtinExtractors",
+      "GraphBuilder",
+      "buildFileAnalysisPrompt",
+      "buildProjectSummaryPrompt",
+      "parseFileAnalysisResponse",
+      "parseProjectSummaryResponse",
+      "LLMFileAnalysis",
+      "LLMProjectSummary",
+      "normalizeNodeId",
+      "normalizeComplexity",
+      "normalizeBatchOutput",
+      "DroppedEdge",
+      "NormalizationStats",
+      "NormalizeBatchResult",
+      "SearchEngine",
+      "SearchResult",
+      "SearchOptions",
+      "getChangedFiles",
+      "getGraphFreshness",
+      "getGraphFreshnessBatch",
+      "isStale",
+      "mergeGraphUpdate",
+      "GraphFreshnessInput",
+      "GraphFreshnessRelation",
+      "GraphFreshnessResult",
+      "GraphFreshnessUnknownReason",
+      "StalenessResult",
+      "detectLayers",
+      "buildLayerDetectionPrompt",
+      "parseLayerDetectionResponse",
+      "applyLLMLayers",
+      "LLMLayerResponse",
+      "buildTourGenerationPrompt",
+      "parseTourGenerationResponse",
+      "generateHeuristicTour",
+      "buildLanguageLessonPrompt",
+      "parseLanguageLessonResponse",
+      "detectLanguageConcepts",
+      "LanguageLessonResult",
+      "PluginRegistry",
+      "LanguageRegistry",
+      "FrameworkRegistry",
+      "builtinLanguageConfigs",
+      "builtinFrameworkConfigs",
+      "LanguageConfigSchema",
+      "FrameworkConfigSchema",
+      "LanguageConfig",
+      "FrameworkConfig",
+      "TreeSitterConfig",
+      "FilePatternConfig",
+      "parsePluginConfig",
+      "serializePluginConfig",
+      "DEFAULT_PLUGIN_CONFIG",
+      "PluginConfig",
+      "PluginEntry",
+      "SemanticSearchEngine",
+      "cosineSimilarity",
+      "SemanticSearchOptions",
+      "extractFileFingerprint",
+      "compareFingerprints",
+      "analyzeChanges",
+      "buildFingerprintStore",
+      "contentHash",
+      "FunctionFingerprint",
+      "ClassFingerprint",
+      "ImportFingerprint",
+      "FileFingerprint",
+      "FingerprintStore",
+      "ChangeLevel",
+      "FileChangeResult",
+      "ChangeAnalysis",
+      "classifyUpdate",
+      "UpdateDecision",
+      "MarkdownParser",
+      "YAMLConfigParser",
+      "JSONConfigParser",
+      "TOMLParser",
+      "EnvParser",
+      "DockerfileParser",
+      "SQLParser",
+      "GraphQLParser",
+      "ProtobufParser",
+      "TerraformParser",
+      "MakefileParser",
+      "ShellParser",
+      "registerAllParsers",
+      "createIgnoreFilter",
+      "DEFAULT_IGNORE_PATTERNS",
+      "IgnoreFilter",
+      "generateStarterIgnoreFile"
+    ],
+    ".opencode/packages/core/src/languages/configs/batch.ts": [
+      "batchConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/c.ts": [
+      "cConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/cpp.ts": [
+      "cppConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/csharp.ts": [
+      "csharpConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/css.ts": [
+      "cssConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/csv.ts": [
+      "csvConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/dart.ts": [
+      "dartConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/dockerfile.ts": [
+      "dockerfileConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/env.ts": [
+      "envConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/github-actions.ts": [
+      "githubActionsConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/go.ts": [
+      "goConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/graphql.ts": [
+      "graphqlConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/html.ts": [
+      "htmlConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/index.ts": [
+      "builtinLanguageConfigs",
+      "typescriptConfig",
+      "javascriptConfig",
+      "pythonConfig",
+      "goConfig",
+      "rustConfig",
+      "javaConfig",
+      "rubyConfig",
+      "phpConfig",
+      "swiftConfig",
+      "kotlinConfig",
+      "scalaConfig",
+      "luaConfig",
+      "cConfig",
+      "cppConfig",
+      "dartConfig",
+      "csharpConfig",
+      "markdownConfig",
+      "yamlConfig",
+      "jsonConfigConfig",
+      "tomlConfig",
+      "envConfig",
+      "xmlConfig",
+      "dockerfileConfig",
+      "sqlConfig",
+      "graphqlConfig",
+      "protobufConfig",
+      "terraformConfig",
+      "githubActionsConfig",
+      "makefileConfig",
+      "shellConfig",
+      "htmlConfig",
+      "cssConfig",
+      "openapiConfig",
+      "kubernetesConfig",
+      "dockerComposeConfig",
+      "jsonSchemaConfig",
+      "csvConfig",
+      "restructuredtextConfig",
+      "powershellConfig",
+      "batchConfig",
+      "jenkinsfileConfig",
+      "plaintextConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/java.ts": [
+      "javaConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/javascript.ts": [
+      "javascriptConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/jenkinsfile.ts": [
+      "jenkinsfileConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/json-config.ts": [
+      "jsonConfigConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/json-schema.ts": [
+      "jsonSchemaConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/kotlin.ts": [
+      "kotlinConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/kubernetes.ts": [
+      "kubernetesConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/lua.ts": [
+      "luaConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/makefile.ts": [
+      "makefileConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/markdown.ts": [
+      "markdownConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/openapi.ts": [
+      "openapiConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/php.ts": [
+      "phpConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/plaintext.ts": [
+      "plaintextConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/powershell.ts": [
+      "powershellConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/protobuf.ts": [
+      "protobufConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/python.ts": [
+      "pythonConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/restructuredtext.ts": [
+      "restructuredtextConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/ruby.ts": [
+      "rubyConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/rust.ts": [
+      "rustConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/scala.ts": [
+      "scalaConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/shell.ts": [
+      "shellConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/sql.ts": [
+      "sqlConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/swift.ts": [
+      "swiftConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/terraform.ts": [
+      "terraformConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/toml.ts": [
+      "tomlConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/typescript.ts": [
+      "typescriptConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/xml.ts": [
+      "xmlConfig"
+    ],
+    ".opencode/packages/core/src/languages/configs/yaml.ts": [
+      "yamlConfig"
+    ],
+    ".opencode/packages/core/src/languages/framework-registry.ts": [
+      "FrameworkRegistry"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/django.ts": [
+      "djangoConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/express.ts": [
+      "expressConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/fastapi.ts": [
+      "fastapiConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/flask.ts": [
+      "flaskConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/gin.ts": [
+      "ginConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/index.ts": [
+      "builtinFrameworkConfigs",
+      "djangoConfig",
+      "fastapiConfig",
+      "flaskConfig",
+      "reactConfig",
+      "nextjsConfig",
+      "expressConfig",
+      "vueConfig",
+      "springConfig",
+      "railsConfig",
+      "ginConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/nextjs.ts": [
+      "nextjsConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/rails.ts": [
+      "railsConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/react.ts": [
+      "reactConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/spring.ts": [
+      "springConfig"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/vue.ts": [
+      "vueConfig"
+    ],
+    ".opencode/packages/core/src/languages/index.ts": [
+      "LanguageConfig",
+      "TreeSitterConfig",
+      "FilePatternConfig",
+      "FrameworkConfig",
+      "LanguageConfigSchema",
+      "TreeSitterConfigSchema",
+      "FilePatternConfigSchema",
+      "FrameworkConfigSchema",
+      "LanguageRegistry",
+      "FrameworkRegistry",
+      "builtinLanguageConfigs",
+      "builtinFrameworkConfigs"
+    ],
+    ".opencode/packages/core/src/languages/language-registry.ts": [
+      "LanguageRegistry"
+    ],
+    ".opencode/packages/core/src/languages/types.ts": [
+      "TreeSitterConfigSchema",
+      "FilePatternConfigSchema",
+      "LanguageConfigSchema",
+      "StrictLanguageConfigSchema",
+      "FrameworkConfigSchema"
+    ],
+    ".opencode/packages/core/src/persistence/index.ts": [
+      "resolveUaDirName",
+      "resolveUaDir",
+      "saveGraph",
+      "loadGraph",
+      "saveMeta",
+      "loadMeta",
+      "saveFingerprints",
+      "loadFingerprints",
+      "saveConfig",
+      "loadConfig",
+      "saveDomainGraph",
+      "loadDomainGraph"
+    ],
+    ".opencode/packages/core/src/persistence/persistence.test.ts": [],
+    ".opencode/packages/core/src/plugins/discovery.ts": [
+      "DEFAULT_PLUGIN_CONFIG",
+      "parsePluginConfig",
+      "serializePluginConfig"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/cpp-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/csharp-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/dart-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/go-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/java-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/kotlin-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/php-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/python-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/ruby-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/rust-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/scala-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/swift-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/typescript-extractor.test.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/base-extractor.ts": [
+      "traverse",
+      "getStringValue",
+      "findChild",
+      "findChildren",
+      "hasChildOfType"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/cpp-extractor.ts": [
+      "CppExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/csharp-extractor.ts": [
+      "CSharpExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/dart-extractor.ts": [
+      "DartExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/go-extractor.ts": [
+      "GoExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/index.ts": [
+      "LanguageExtractor",
+      "TreeSitterNode",
+      "traverse",
+      "getStringValue",
+      "findChild",
+      "findChildren",
+      "hasChildOfType",
+      "TypeScriptExtractor",
+      "PythonExtractor",
+      "GoExtractor",
+      "RustExtractor",
+      "JavaExtractor",
+      "RubyExtractor",
+      "PhpExtractor",
+      "CppExtractor",
+      "CSharpExtractor",
+      "DartExtractor",
+      "KotlinExtractor",
+      "SwiftExtractor",
+      "ScalaExtractor",
+      "builtinExtractors"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/java-extractor.ts": [
+      "JavaExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/kotlin-extractor.ts": [
+      "KotlinExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/php-extractor.ts": [
+      "PhpExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/python-extractor.ts": [
+      "PythonExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/ruby-extractor.ts": [
+      "RubyExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/rust-extractor.ts": [
+      "RustExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/scala-extractor.ts": [
+      "ScalaExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/swift-extractor.ts": [
+      "SwiftExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/types.ts": [],
+    ".opencode/packages/core/src/plugins/extractors/typescript-extractor.ts": [
+      "TypeScriptExtractor"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/dockerfile-parser.ts": [
+      "DockerfileParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/env-parser.ts": [
+      "EnvParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/graphql-parser.ts": [
+      "GraphQLParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/index.ts": [
+      "MarkdownParser",
+      "YAMLConfigParser",
+      "JSONConfigParser",
+      "TOMLParser",
+      "EnvParser",
+      "DockerfileParser",
+      "SQLParser",
+      "GraphQLParser",
+      "ProtobufParser",
+      "TerraformParser",
+      "MakefileParser",
+      "ShellParser",
+      "registerAllParsers"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/json-parser.ts": [
+      "stripJsoncSyntax",
+      "JSONConfigParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/makefile-parser.ts": [
+      "MakefileParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/markdown-parser.ts": [
+      "MarkdownParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/protobuf-parser.ts": [
+      "ProtobufParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/shell-parser.ts": [
+      "ShellParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/sql-parser.ts": [
+      "SQLParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/terraform-parser.ts": [
+      "TerraformParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/toml-parser.ts": [
+      "TOMLParser"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/yaml-parser.ts": [
+      "YAMLConfigParser"
+    ],
+    ".opencode/packages/core/src/plugins/registry.ts": [
+      "PluginRegistry"
+    ],
+    ".opencode/packages/core/src/plugins/tree-sitter-plugin.test.ts": [],
+    ".opencode/packages/core/src/plugins/tree-sitter-plugin.ts": [
+      "TreeSitterPlugin"
+    ],
+    ".opencode/packages/core/src/schema.ts": [
+      "EdgeTypeSchema",
+      "NODE_TYPE_ALIASES",
+      "DESIGN_NODE_TYPE_ALIASES",
+      "NON_DESIGN_NODE_TYPE_ALIASES",
+      "EDGE_TYPE_ALIASES",
+      "DESIGN_EDGE_TYPE_ALIASES",
+      "NON_DESIGN_EDGE_TYPE_ALIASES",
+      "COMPLEXITY_ALIASES",
+      "DIRECTION_ALIASES",
+      "sanitizeGraph",
+      "autoFixGraph",
+      "GraphNodeSchema",
+      "GraphEdgeSchema",
+      "LayerSchema",
+      "TourStepSchema",
+      "ProjectMetaSchema",
+      "KnowledgeGraphSchema",
+      "normalizeGraph",
+      "validateGraph"
+    ],
+    ".opencode/packages/core/src/search.ts": [
+      "SearchEngine"
+    ],
+    ".opencode/packages/core/src/staleness.ts": [
+      "getChangedFiles",
+      "isStale",
+      "getGraphFreshnessBatch",
+      "getGraphFreshness",
+      "mergeGraphUpdate"
+    ],
+    ".opencode/packages/core/src/types.test.ts": [],
+    ".opencode/packages/core/src/types.ts": [],
+    ".opencode/packages/core/vitest.config.ts": [],
+    ".opencode/packages/dashboard/scripts/benchmark-aggregations.mjs": [],
+    ".opencode/packages/dashboard/scripts/benchmark-layout.mjs": [],
+    ".opencode/packages/dashboard/src/App.tsx": [],
+    ".opencode/packages/dashboard/src/__tests__/allNodeTypes.test.ts": [],
+    ".opencode/packages/dashboard/src/__tests__/edgeCategories.test.ts": [],
+    ".opencode/packages/dashboard/src/__tests__/freshness.test.ts": [],
+    ".opencode/packages/dashboard/src/__tests__/store-navigation.test.ts": [],
+    ".opencode/packages/dashboard/src/__tests__/vite-staleness.test.ts": [],
+    ".opencode/packages/dashboard/src/components/Breadcrumb.tsx": [
+      "Breadcrumb"
+    ],
+    ".opencode/packages/dashboard/src/components/CodeViewer.tsx": [
+      "CodeViewer"
+    ],
+    ".opencode/packages/dashboard/src/components/ContainerNode.tsx": [],
+    ".opencode/packages/dashboard/src/components/CustomNode.tsx": [],
+    ".opencode/packages/dashboard/src/components/DiffToggle.tsx": [
+      "DiffToggle"
+    ],
+    ".opencode/packages/dashboard/src/components/DomainClusterNode.tsx": [],
+    ".opencode/packages/dashboard/src/components/DomainGraphView.tsx": [
+      "DomainGraphView"
+    ],
+    ".opencode/packages/dashboard/src/components/ExportMenu.tsx": [
+      "ExportMenu"
+    ],
+    ".opencode/packages/dashboard/src/components/FileExplorer.tsx": [
+      "FileExplorer"
+    ],
+    ".opencode/packages/dashboard/src/components/FilterPanel.tsx": [
+      "FilterPanel"
+    ],
+    ".opencode/packages/dashboard/src/components/FlowNode.tsx": [],
+    ".opencode/packages/dashboard/src/components/GraphView.tsx": [
+      "STRUCTURAL_VISIBLE_TYPES",
+      "GraphView"
+    ],
+    ".opencode/packages/dashboard/src/components/KeyboardShortcutsHelp.tsx": [
+      "KeyboardShortcutsHelp"
+    ],
+    ".opencode/packages/dashboard/src/components/KnowledgeGraphView.tsx": [
+      "KnowledgeGraphView"
+    ],
+    ".opencode/packages/dashboard/src/components/LayerClusterNode.tsx": [],
+    ".opencode/packages/dashboard/src/components/LayerLegend.tsx": [
+      "LAYER_PALETTE",
+      "getLayerColor",
+      "LayerLegend"
+    ],
+    ".opencode/packages/dashboard/src/components/LearnPanel.tsx": [
+      "LearnPanel"
+    ],
+    ".opencode/packages/dashboard/src/components/MobileBottomNav.tsx": [
+      "MobileBottomNav"
+    ],
+    ".opencode/packages/dashboard/src/components/MobileDrawer.tsx": [
+      "MobileDrawer"
+    ],
+    ".opencode/packages/dashboard/src/components/MobileLayout.tsx": [
+      "MobileLayout"
+    ],
+    ".opencode/packages/dashboard/src/components/NodeInfo.tsx": [
+      "NodeInfo"
+    ],
+    ".opencode/packages/dashboard/src/components/NodeTooltip.tsx": [
+      "NodeTooltip"
+    ],
+    ".opencode/packages/dashboard/src/components/OnboardingOverlay.tsx": [
+      "OnboardingOverlay"
+    ],
+    ".opencode/packages/dashboard/src/components/PathFinderModal.tsx": [
+      "PathFinderModal"
+    ],
+    ".opencode/packages/dashboard/src/components/PersonaSelector.tsx": [
+      "PersonaSelector"
+    ],
+    ".opencode/packages/dashboard/src/components/PortalNode.tsx": [],
+    ".opencode/packages/dashboard/src/components/ProjectOverview.tsx": [
+      "ProjectOverview"
+    ],
+    ".opencode/packages/dashboard/src/components/SearchBar.tsx": [
+      "SearchBar"
+    ],
+    ".opencode/packages/dashboard/src/components/StalenessBanner.tsx": [
+      "buildFreshnessBanner",
+      "StalenessBanner"
+    ],
+    ".opencode/packages/dashboard/src/components/StepNode.tsx": [],
+    ".opencode/packages/dashboard/src/components/ThemePicker.tsx": [
+      "ThemePicker"
+    ],
+    ".opencode/packages/dashboard/src/components/TokenGate.tsx": [
+      "TokenGate"
+    ],
+    ".opencode/packages/dashboard/src/components/WarningBanner.tsx": [
+      "WarningBanner"
+    ],
+    ".opencode/packages/dashboard/src/components/__tests__/StalenessBanner.test.ts": [],
+    ".opencode/packages/dashboard/src/components/__tests__/structuralVisibleTypes.test.ts": [],
+    ".opencode/packages/dashboard/src/contexts/I18nContext.tsx": [
+      "useI18n",
+      "I18nProvider"
+    ],
+    ".opencode/packages/dashboard/src/freshness.ts": [
+      "isGraphFreshnessResult",
+      "isDashboardFreshnessReport",
+      "shouldRequestFreshness",
+      "requestFreshnessReport",
+      "startFreshnessRefresh"
+    ],
+    ".opencode/packages/dashboard/src/hooks/useIsMobile.ts": [
+      "useIsMobile"
+    ],
+    ".opencode/packages/dashboard/src/hooks/useKeyboardShortcuts.ts": [
+      "useKeyboardShortcuts",
+      "formatShortcutKey"
+    ],
+    ".opencode/packages/dashboard/src/locales/en.ts": [
+      "en"
+    ],
+    ".opencode/packages/dashboard/src/locales/index.ts": [
+      "locales",
+      "getLocale",
+      "resolveLocaleKey",
+      "en",
+      "zh",
+      "\"zh-TW\"",
+      "ja",
+      "ko",
+      "ru"
+    ],
+    ".opencode/packages/dashboard/src/locales/ja.ts": [
+      "ja"
+    ],
+    ".opencode/packages/dashboard/src/locales/ko.ts": [
+      "ko"
+    ],
+    ".opencode/packages/dashboard/src/locales/ru.ts": [
+      "ru"
+    ],
+    ".opencode/packages/dashboard/src/locales/zh-TW.ts": [
+      "zhTW"
+    ],
+    ".opencode/packages/dashboard/src/locales/zh.ts": [
+      "zh"
+    ],
+    ".opencode/packages/dashboard/src/main.tsx": [],
+    ".opencode/packages/dashboard/src/store.ts": [
+      "ALL_NODE_TYPES",
+      "ALL_COMPLEXITIES",
+      "ALL_EDGE_CATEGORIES",
+      "EDGE_CATEGORY_MAP",
+      "DOMAIN_EDGE_TYPES",
+      "useDashboardStore"
+    ],
+    ".opencode/packages/dashboard/src/themes/ThemeContext.tsx": [
+      "ThemeProvider",
+      "useTheme"
+    ],
+    ".opencode/packages/dashboard/src/themes/index.ts": [
+      "ThemeProvider",
+      "useTheme",
+      "PRESETS",
+      "getPreset",
+      "getAccent",
+      "applyTheme",
+      "HeadingFont",
+      "PresetId",
+      "ThemeConfig",
+      "ThemePreset",
+      "AccentSwatch",
+      "DEFAULT_THEME_CONFIG"
+    ],
+    ".opencode/packages/dashboard/src/themes/presets.ts": [
+      "PRESETS",
+      "getPreset",
+      "getAccent"
+    ],
+    ".opencode/packages/dashboard/src/themes/theme-engine.ts": [
+      "hexToRgb",
+      "applyTheme"
+    ],
+    ".opencode/packages/dashboard/src/themes/types.ts": [
+      "DEFAULT_THEME_CONFIG"
+    ],
+    ".opencode/packages/dashboard/src/utils/__tests__/containers.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/__tests__/edgeAggregation.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/__tests__/elk-layout.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/__tests__/filters.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/__tests__/force-layout-client.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/__tests__/force-layout.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/__tests__/layerStats.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/__tests__/smoke.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/containers.ts": [
+      "deriveContainers"
+    ],
+    ".opencode/packages/dashboard/src/utils/edgeAggregation.ts": [
+      "aggregateLayerEdges",
+      "computePortals",
+      "findCrossLayerFileNodes",
+      "aggregateContainerEdges"
+    ],
+    ".opencode/packages/dashboard/src/utils/elk-layout.ts": [
+      "repairElkInput",
+      "applyElkLayout"
+    ],
+    ".opencode/packages/dashboard/src/utils/filters.ts": [
+      "filterNodes",
+      "filterEdges"
+    ],
+    ".opencode/packages/dashboard/src/utils/force-layout-client.ts": [
+      "ForceLayoutCancelledError",
+      "startForceLayoutTask",
+      "createFallbackGrid"
+    ],
+    ".opencode/packages/dashboard/src/utils/force-layout.ts": [
+      "computeForceLayout"
+    ],
+    ".opencode/packages/dashboard/src/utils/force-layout.worker.ts": [],
+    ".opencode/packages/dashboard/src/utils/layerStats.ts": [
+      "computeLayerStats"
+    ],
+    ".opencode/packages/dashboard/src/utils/layout.ts": [
+      "NODE_WIDTH",
+      "NODE_HEIGHT",
+      "LAYER_CLUSTER_WIDTH",
+      "LAYER_CLUSTER_HEIGHT",
+      "PORTAL_NODE_WIDTH",
+      "PORTAL_NODE_HEIGHT",
+      "applyDagreLayout",
+      "ELK_DEFAULT_LAYOUT_OPTIONS",
+      "nodesToElkInput",
+      "mergeElkPositions"
+    ],
+    ".opencode/packages/dashboard/src/utils/layout.worker.ts": [],
+    ".opencode/packages/dashboard/src/utils/louvain.ts": [
+      "detectCommunities"
+    ],
+    ".opencode/packages/dashboard/src/vite-env.d.ts": [],
+    ".opencode/packages/dashboard/vite.config.demo.ts": [],
+    ".opencode/packages/dashboard/vite.config.ts": [
+      "readGraphFreshness",
+      "createDashboardDataMiddleware"
+    ],
+    ".opencode/packages/tree-sitter-dart-wasm/tree-sitter-dart.wasm": [],
+    ".opencode/packages/tree-sitter-swift-wasm/.swift-grammar-pin": [],
+    ".opencode/packages/tree-sitter-swift-wasm/tree-sitter-swift.wasm": [],
+    ".opencode/packages/viewer/bin/viewer.mjs": [],
+    ".opencode/packages/viewer/build.mjs": [],
+    ".opencode/skills/understand-domain/extract-domain-context.py": [
+      "resolve_ua_dir",
+      "parse_gitignore",
+      "is_ignored",
+      "scan_file_tree",
+      "detect_entry_points",
+      "extract_file_signatures",
+      "extract_metadata",
+      "_truncate_to_fit",
+      "main"
+    ],
+    ".opencode/skills/understand-figma/figma-merge.mjs": [],
+    ".opencode/skills/understand-figma/figma-scan.mjs": [],
+    ".opencode/skills/understand-knowledge/merge-knowledge-graph.py": [
+      "resolve_ua_dir",
+      "_find_markdown_case_insensitive",
+      "normalize_node_type",
+      "normalize_edge_type",
+      "normalize_entity_name",
+      "merge",
+      "main"
+    ],
+    ".opencode/skills/understand-knowledge/parse-knowledge-base.py": [
+      "resolve_ua_dir",
+      "find_markdown_case_insensitive",
+      "detect_format",
+      "extract_frontmatter",
+      "extract_wikilinks",
+      "extract_headings",
+      "extract_code_blocks",
+      "extract_first_paragraph",
+      "extract_h1",
+      "parse_index",
+      "parse_log",
+      "build_name_to_stem_map",
+      "resolve_wikilink",
+      "parse_wiki",
+      "main"
+    ],
+    ".opencode/skills/understand/build-fingerprints.mjs": [],
+    ".opencode/skills/understand/compute-batches.mjs": [],
+    ".opencode/skills/understand/extract-import-map.mjs": [
+      "resolveTsJsImport",
+      "resolvePythonImport",
+      "resolveGoImport",
+      "resolveJavaImport",
+      "resolveKotlinImport",
+      "resolveScalaImport",
+      "resolveCSharpImport",
+      "resolveSwiftImport",
+      "resolveRubyImport",
+      "resolvePhpImport",
+      "resolveRustImport",
+      "resolveCppImport"
+    ],
+    ".opencode/skills/understand/extract-structure-result.mjs": [
+      "analyzeFileWithOutcomes",
+      "buildResult"
+    ],
+    ".opencode/skills/understand/extract-structure.mjs": [
+      "analyzeFileWithOutcomes",
+      "buildResult"
+    ],
+    ".opencode/skills/understand/generate-ignore.mjs": [],
+    ".opencode/skills/understand/merge-batch-graphs.py": [
+      "resolve_ua_dir",
+      "normalize_direction",
+      "_num",
+      "parse_batch_filename",
+      "batch_sort_key",
+      "load_batch",
+      "classify_id_fix",
+      "normalize_node_id",
+      "normalize_complexity",
+      "_path_segments",
+      "_basename",
+      "is_test_path",
+      "_strip_test_infix",
+      "_join",
+      "_add_unique",
+      "_js_ts_sibling_candidates",
+      "production_candidates",
+      "_file_node_path",
+      "_swap_tested_by_in_place",
+      "_ensure_tested_tag",
+      "link_tests",
+      "merge_and_normalize",
+      "recover_imports_from_scan",
+      "main"
+    ],
+    ".opencode/skills/understand/merge-subdomain-graphs.py": [
+      "resolve_ua_dir",
+      "_num",
+      "load_graph",
+      "merge_graphs",
+      "load_pending_structural_edges",
+      "write_merge_report",
+      "main"
+    ],
+    ".opencode/skills/understand/scan-project.mjs": [
+      "detectLanguage",
+      "detectCategory",
+      "estimateComplexity"
+    ],
+    "backend/alembic/README": [],
+    "backend/alembic/env.py": [
+      "run_migrations_offline",
+      "run_migrations_online"
+    ],
+    "backend/alembic/script.py.mako": [],
+    "backend/alembic/versions/ce3e0c013c1f_initial_migration.py": [
+      "upgrade",
+      "downgrade"
+    ],
+    "backend/app.db": [],
+    "backend/app/api/__init__.py": [],
+    "backend/app/api/router.py": [],
+    "backend/app/api/v1/__init__.py": [],
+    "backend/app/api/v1/endpoints/__init__.py": [],
+    "backend/app/api/v1/endpoints/health.py": [
+      "health_check"
+    ],
+    "backend/app/core/__init__.py": [],
+    "backend/app/core/config.py": [
+      "Settings"
+    ],
+    "backend/app/core/database.py": [
+      "get_db"
+    ],
+    "backend/app/core/security.py": [
+      "create_access_token",
+      "verify_token"
+    ],
+    "backend/app/main.py": [
+      "lifespan",
+      "http_exception_handler",
+      "general_exception_handler",
+      "health_check"
+    ],
+    "backend/tests/__init__.py": [],
+    "backend/tests/conftest.py": [
+      "session_fixture",
+      "client_fixture"
+    ],
+    "backend/tests/test_api_cors.py": [
+      "test_cors_preflight_request",
+      "test_cors_request_from_allowed_origin"
+    ],
+    "backend/tests/test_api_errors.py": [
+      "test_http_exception_handler",
+      "test_general_exception_handler"
+    ],
+    "backend/tests/test_api_health.py": [
+      "test_health_check_root",
+      "test_health_check_v1"
+    ],
+    "backend/tests/test_config.py": [
+      "test_default_settings",
+      "test_settings_has_required_fields",
+      "test_database_url_default"
+    ],
+    "backend/tests/test_database.py": [
+      "setup_test_db",
+      "test_database_connection",
+      "test_get_db_dependency"
+    ],
+    "frontend/src/App.vue": [],
+    "frontend/src/__tests__/__init__.ts": [],
+    "frontend/src/__tests__/components/App.spec.ts": [],
+    "frontend/src/__tests__/router/index.spec.ts": [],
+    "frontend/src/__tests__/services/api.spec.ts": [],
+    "frontend/src/__tests__/setup.ts": [],
+    "frontend/src/__tests__/stores/theme.spec.ts": [],
+    "frontend/src/main.ts": [],
+    "frontend/src/plugins/vuetify.ts": [],
+    "frontend/src/router/index.ts": [],
+    "frontend/src/services/api.ts": [
+      "healthCheck",
+      "getApiHealth"
+    ],
+    "frontend/src/stores/theme.ts": [
+      "useThemeStore"
+    ],
+    "frontend/src/vite-env.d.ts": [],
+    "frontend/vite.config.ts": [],
+    "frontend/vitest.config.ts": []
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": "backend/Dockerfile",
+          "language": "dockerfile",
+          "sizeLines": 18,
+          "fileCategory": "infra"
+        }
+      ],
+      "batchImportData": {
+        "backend/Dockerfile": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "frontend/Dockerfile",
+          "language": "dockerfile",
+          "sizeLines": 17,
+          "fileCategory": "infra"
+        }
+      ],
+      "batchImportData": {
+        "frontend/Dockerfile": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": ".github/workflows/openwiki-update.yml",
+          "language": "yaml",
+          "sizeLines": 51,
+          "fileCategory": "infra"
+        }
+      ],
+      "batchImportData": {
+        ".github/workflows/openwiki-update.yml": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 4,
+      "files": [
+        {
+          "path": ".agent/workflows/opsx-apply.md",
+          "language": "markdown",
+          "sizeLines": 152,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/workflows/opsx-archive.md",
+          "language": "markdown",
+          "sizeLines": 157,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/workflows/opsx-explore.md",
+          "language": "markdown",
+          "sizeLines": 171,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/workflows/opsx-propose.md",
+          "language": "markdown",
+          "sizeLines": 106,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/workflows/opsx-sync.md",
+          "language": "markdown",
+          "sizeLines": 140,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/workflows/opsx-update.md",
+          "language": "markdown",
+          "sizeLines": 78,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".agent/workflows/opsx-apply.md": [],
+        ".agent/workflows/opsx-archive.md": [],
+        ".agent/workflows/opsx-explore.md": [],
+        ".agent/workflows/opsx-propose.md": [],
+        ".agent/workflows/opsx-sync.md": [],
+        ".agent/workflows/opsx-update.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 5,
+      "files": [
+        {
+          "path": ".env.example",
+          "language": "config",
+          "sizeLines": 6,
+          "fileCategory": "config"
+        },
+        {
+          "path": "AGENTS.md",
+          "language": "markdown",
+          "sizeLines": 54,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "CLAUDE.md",
+          "language": "markdown",
+          "sizeLines": 54,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 124,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docker-compose.yml",
+          "language": "yaml",
+          "sizeLines": 16,
+          "fileCategory": "infra"
+        },
+        {
+          "path": "prompts.md",
+          "language": "markdown",
+          "sizeLines": 338,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "setup.md",
+          "language": "markdown",
+          "sizeLines": 55,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".env.example": [],
+        "AGENTS.md": [],
+        "CLAUDE.md": [],
+        "README.md": [],
+        "docker-compose.yml": [],
+        "prompts.md": [],
+        "setup.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 6,
+      "files": [
+        {
+          "path": ".opencode/agents/architecture-analyzer.md",
+          "language": "markdown",
+          "sizeLines": 481,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/article-analyzer.md",
+          "language": "markdown",
+          "sizeLines": 92,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/assemble-reviewer.md",
+          "language": "markdown",
+          "sizeLines": 96,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/design-analyzer.md",
+          "language": "markdown",
+          "sizeLines": 51,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/domain-analyzer.md",
+          "language": "markdown",
+          "sizeLines": 124,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/file-analyzer.md",
+          "language": "markdown",
+          "sizeLines": 522,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/graph-reviewer.md",
+          "language": "markdown",
+          "sizeLines": 240,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/knowledge-graph-guide.md",
+          "language": "markdown",
+          "sizeLines": 100,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/project-scanner.md",
+          "language": "markdown",
+          "sizeLines": 250,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/agents/tour-builder.md",
+          "language": "markdown",
+          "sizeLines": 379,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/agents/architecture-analyzer.md": [],
+        ".opencode/agents/article-analyzer.md": [],
+        ".opencode/agents/assemble-reviewer.md": [],
+        ".opencode/agents/design-analyzer.md": [],
+        ".opencode/agents/domain-analyzer.md": [],
+        ".opencode/agents/file-analyzer.md": [],
+        ".opencode/agents/graph-reviewer.md": [],
+        ".opencode/agents/knowledge-graph-guide.md": [],
+        ".opencode/agents/project-scanner.md": [],
+        ".opencode/agents/tour-builder.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 7,
+      "files": [
+        {
+          "path": ".opencode/commands/opsx-apply.md",
+          "language": "markdown",
+          "sizeLines": 152,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/commands/opsx-archive.md",
+          "language": "markdown",
+          "sizeLines": 157,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/commands/opsx-explore.md",
+          "language": "markdown",
+          "sizeLines": 171,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/commands/opsx-propose.md",
+          "language": "markdown",
+          "sizeLines": 106,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/commands/opsx-sync.md",
+          "language": "markdown",
+          "sizeLines": 140,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/commands/opsx-update.md",
+          "language": "markdown",
+          "sizeLines": 78,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/commands/opsx-apply.md": [],
+        ".opencode/commands/opsx-archive.md": [],
+        ".opencode/commands/opsx-explore.md": [],
+        ".opencode/commands/opsx-propose.md": [],
+        ".opencode/commands/opsx-sync.md": [],
+        ".opencode/commands/opsx-update.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 8,
+      "files": [
+        {
+          "path": ".opencode/packages/dashboard/index.html",
+          "language": "html",
+          "sizeLines": 19,
+          "fileCategory": "markup"
+        },
+        {
+          "path": ".opencode/packages/dashboard/tsconfig.app.json",
+          "language": "json",
+          "sizeLines": 24,
+          "fileCategory": "config"
+        },
+        {
+          "path": ".opencode/packages/dashboard/tsconfig.json",
+          "language": "json",
+          "sizeLines": 4,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/dashboard/index.html": [],
+        ".opencode/packages/dashboard/tsconfig.app.json": [],
+        ".opencode/packages/dashboard/tsconfig.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 9,
+      "files": [
+        {
+          "path": ".opencode/skills/understand/frameworks/django.md",
+          "language": "markdown",
+          "sizeLines": 67,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/express.md",
+          "language": "markdown",
+          "sizeLines": 57,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/fastapi.md",
+          "language": "markdown",
+          "sizeLines": 58,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/flask.md",
+          "language": "markdown",
+          "sizeLines": 53,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/gin.md",
+          "language": "markdown",
+          "sizeLines": 59,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/nextjs.md",
+          "language": "markdown",
+          "sizeLines": 59,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/rails.md",
+          "language": "markdown",
+          "sizeLines": 65,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/react.md",
+          "language": "markdown",
+          "sizeLines": 55,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/spring.md",
+          "language": "markdown",
+          "sizeLines": 59,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/frameworks/vue.md",
+          "language": "markdown",
+          "sizeLines": 59,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/skills/understand/frameworks/django.md": [],
+        ".opencode/skills/understand/frameworks/express.md": [],
+        ".opencode/skills/understand/frameworks/fastapi.md": [],
+        ".opencode/skills/understand/frameworks/flask.md": [],
+        ".opencode/skills/understand/frameworks/gin.md": [],
+        ".opencode/skills/understand/frameworks/nextjs.md": [],
+        ".opencode/skills/understand/frameworks/rails.md": [],
+        ".opencode/skills/understand/frameworks/react.md": [],
+        ".opencode/skills/understand/frameworks/spring.md": [],
+        ".opencode/skills/understand/frameworks/vue.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 10,
+      "files": [
+        {
+          "path": ".opencode/skills/understand/languages/cpp.md",
+          "language": "markdown",
+          "sizeLines": 47,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/csharp.md",
+          "language": "markdown",
+          "sizeLines": 46,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/css.md",
+          "language": "markdown",
+          "sizeLines": 37,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/dockerfile.md",
+          "language": "markdown",
+          "sizeLines": 34,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/go.md",
+          "language": "markdown",
+          "sizeLines": 47,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/graphql.md",
+          "language": "markdown",
+          "sizeLines": 35,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/html.md",
+          "language": "markdown",
+          "sizeLines": 34,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/java.md",
+          "language": "markdown",
+          "sizeLines": 45,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/javascript.md",
+          "language": "markdown",
+          "sizeLines": 46,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/json.md",
+          "language": "markdown",
+          "sizeLines": 34,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/kotlin.md",
+          "language": "markdown",
+          "sizeLines": 45,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/markdown.md",
+          "language": "markdown",
+          "sizeLines": 34,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/php.md",
+          "language": "markdown",
+          "sizeLines": 46,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/protobuf.md",
+          "language": "markdown",
+          "sizeLines": 34,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/python.md",
+          "language": "markdown",
+          "sizeLines": 48,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/ruby.md",
+          "language": "markdown",
+          "sizeLines": 46,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/rust.md",
+          "language": "markdown",
+          "sizeLines": 47,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/scala.md",
+          "language": "markdown",
+          "sizeLines": 51,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/shell.md",
+          "language": "markdown",
+          "sizeLines": 35,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/sql.md",
+          "language": "markdown",
+          "sizeLines": 36,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/skills/understand/languages/cpp.md": [],
+        ".opencode/skills/understand/languages/csharp.md": [],
+        ".opencode/skills/understand/languages/css.md": [],
+        ".opencode/skills/understand/languages/dockerfile.md": [],
+        ".opencode/skills/understand/languages/go.md": [],
+        ".opencode/skills/understand/languages/graphql.md": [],
+        ".opencode/skills/understand/languages/html.md": [],
+        ".opencode/skills/understand/languages/java.md": [],
+        ".opencode/skills/understand/languages/javascript.md": [],
+        ".opencode/skills/understand/languages/json.md": [],
+        ".opencode/skills/understand/languages/kotlin.md": [],
+        ".opencode/skills/understand/languages/markdown.md": [],
+        ".opencode/skills/understand/languages/php.md": [],
+        ".opencode/skills/understand/languages/protobuf.md": [],
+        ".opencode/skills/understand/languages/python.md": [],
+        ".opencode/skills/understand/languages/ruby.md": [],
+        ".opencode/skills/understand/languages/rust.md": [],
+        ".opencode/skills/understand/languages/scala.md": [],
+        ".opencode/skills/understand/languages/shell.md": [],
+        ".opencode/skills/understand/languages/sql.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 11,
+      "files": [
+        {
+          "path": ".opencode/skills/understand/languages/swift.md",
+          "language": "markdown",
+          "sizeLines": 46,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/terraform.md",
+          "language": "markdown",
+          "sizeLines": 38,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/typescript.md",
+          "language": "markdown",
+          "sizeLines": 46,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/languages/yaml.md",
+          "language": "markdown",
+          "sizeLines": 35,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/skills/understand/languages/swift.md": [],
+        ".opencode/skills/understand/languages/terraform.md": [],
+        ".opencode/skills/understand/languages/typescript.md": [],
+        ".opencode/skills/understand/languages/yaml.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 12,
+      "files": [
+        {
+          "path": ".opencode/skills/understand/locales/en.md",
+          "language": "markdown",
+          "sizeLines": 43,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/locales/ja.md",
+          "language": "markdown",
+          "sizeLines": 48,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/locales/ko.md",
+          "language": "markdown",
+          "sizeLines": 48,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/locales/ru.md",
+          "language": "markdown",
+          "sizeLines": 49,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/locales/zh-TW.md",
+          "language": "markdown",
+          "sizeLines": 48,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/locales/zh.md",
+          "language": "markdown",
+          "sizeLines": 48,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/skills/understand/locales/en.md": [],
+        ".opencode/skills/understand/locales/ja.md": [],
+        ".opencode/skills/understand/locales/ko.md": [],
+        ".opencode/skills/understand/locales/ru.md": [],
+        ".opencode/skills/understand/locales/zh-TW.md": [],
+        ".opencode/skills/understand/locales/zh.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 13,
+      "files": [
+        {
+          "path": "backend/alembic.ini",
+          "language": "config",
+          "sizeLines": 149,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/docker-entrypoint.sh",
+          "language": "shell",
+          "sizeLines": 9,
+          "fileCategory": "script"
+        },
+        {
+          "path": "backend/pytest.ini",
+          "language": "config",
+          "sizeLines": 3,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/requirements.txt",
+          "language": "txt",
+          "sizeLines": 11,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "backend/alembic.ini": [],
+        "backend/docker-entrypoint.sh": [],
+        "backend/pytest.ini": [],
+        "backend/requirements.txt": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 14,
+      "files": [
+        {
+          "path": "frontend/index.html",
+          "language": "html",
+          "sizeLines": 13,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "frontend/package.json",
+          "language": "json",
+          "sizeLines": 29,
+          "fileCategory": "config"
+        },
+        {
+          "path": "frontend/tsconfig.json",
+          "language": "json",
+          "sizeLines": 21,
+          "fileCategory": "config"
+        },
+        {
+          "path": "frontend/tsconfig.node.json",
+          "language": "json",
+          "sizeLines": 10,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "frontend/index.html": [],
+        "frontend/package.json": [],
+        "frontend/tsconfig.json": [],
+        "frontend/tsconfig.node.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 15,
+      "files": [
+        {
+          "path": "openspec/changes/add-tests-for-all-features/.openspec.yaml",
+          "language": "yaml",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/design.md",
+          "language": "markdown",
+          "sizeLines": 68,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/proposal.md",
+          "language": "markdown",
+          "sizeLines": 33,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/tasks.md",
+          "language": "markdown",
+          "sizeLines": 45,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "openspec/changes/add-tests-for-all-features/.openspec.yaml": [],
+        "openspec/changes/add-tests-for-all-features/design.md": [],
+        "openspec/changes/add-tests-for-all-features/proposal.md": [],
+        "openspec/changes/add-tests-for-all-features/tasks.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 16,
+      "files": [
+        {
+          "path": "openspec/changes/archive/2026-07-23-fix-alembic-configuration/.openspec.yaml",
+          "language": "yaml",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        },
+        {
+          "path": "openspec/changes/archive/2026-07-23-fix-alembic-configuration/design.md",
+          "language": "markdown",
+          "sizeLines": 50,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/archive/2026-07-23-fix-alembic-configuration/proposal.md",
+          "language": "markdown",
+          "sizeLines": 26,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/archive/2026-07-23-fix-alembic-configuration/tasks.md",
+          "language": "markdown",
+          "sizeLines": 26,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "openspec/changes/archive/2026-07-23-fix-alembic-configuration/.openspec.yaml": [],
+        "openspec/changes/archive/2026-07-23-fix-alembic-configuration/design.md": [],
+        "openspec/changes/archive/2026-07-23-fix-alembic-configuration/proposal.md": [],
+        "openspec/changes/archive/2026-07-23-fix-alembic-configuration/tasks.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 17,
+      "files": [
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/.openspec.yaml",
+          "language": "yaml",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/design.md",
+          "language": "markdown",
+          "sizeLines": 75,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/proposal.md",
+          "language": "markdown",
+          "sizeLines": 37,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/tasks.md",
+          "language": "markdown",
+          "sizeLines": 39,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "openspec/changes/enhance-fastapi-backend/.openspec.yaml": [],
+        "openspec/changes/enhance-fastapi-backend/design.md": [],
+        "openspec/changes/enhance-fastapi-backend/proposal.md": [],
+        "openspec/changes/enhance-fastapi-backend/tasks.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 18,
+      "files": [
+        {
+          "path": "openspec/changes/fix-pinia-typescript-conflict/.openspec.yaml",
+          "language": "yaml",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        },
+        {
+          "path": "openspec/changes/fix-pinia-typescript-conflict/design.md",
+          "language": "markdown",
+          "sizeLines": 47,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/fix-pinia-typescript-conflict/proposal.md",
+          "language": "markdown",
+          "sizeLines": 26,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/fix-pinia-typescript-conflict/tasks.md",
+          "language": "markdown",
+          "sizeLines": 18,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "openspec/changes/fix-pinia-typescript-conflict/.openspec.yaml": [],
+        "openspec/changes/fix-pinia-typescript-conflict/design.md": [],
+        "openspec/changes/fix-pinia-typescript-conflict/proposal.md": [],
+        "openspec/changes/fix-pinia-typescript-conflict/tasks.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 19,
+      "files": [
+        {
+          "path": "openspec/changes/setup-project-skeleton/.openspec.yaml",
+          "language": "yaml",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        },
+        {
+          "path": "openspec/changes/setup-project-skeleton/design.md",
+          "language": "markdown",
+          "sizeLines": 65,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/setup-project-skeleton/proposal.md",
+          "language": "markdown",
+          "sizeLines": 27,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/setup-project-skeleton/tasks.md",
+          "language": "markdown",
+          "sizeLines": 29,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "openspec/changes/setup-project-skeleton/.openspec.yaml": [],
+        "openspec/changes/setup-project-skeleton/design.md": [],
+        "openspec/changes/setup-project-skeleton/proposal.md": [],
+        "openspec/changes/setup-project-skeleton/tasks.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 20,
+      "files": [
+        {
+          "path": "openwiki/.last-update.json",
+          "language": "json",
+          "sizeLines": 6,
+          "fileCategory": "config"
+        },
+        {
+          "path": "openwiki/INSTRUCTIONS.md",
+          "language": "markdown",
+          "sizeLines": 1,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openwiki/backend-service.md",
+          "language": "markdown",
+          "sizeLines": 111,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openwiki/docker-orchestration.md",
+          "language": "markdown",
+          "sizeLines": 57,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openwiki/frontend-app.md",
+          "language": "markdown",
+          "sizeLines": 115,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openwiki/index.md",
+          "language": "markdown",
+          "sizeLines": 12,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openwiki/quickstart.md",
+          "language": "markdown",
+          "sizeLines": 141,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "openwiki/.last-update.json": [],
+        "openwiki/INSTRUCTIONS.md": [],
+        "openwiki/backend-service.md": [],
+        "openwiki/docker-orchestration.md": [],
+        "openwiki/frontend-app.md": [],
+        "openwiki/index.md": [],
+        "openwiki/quickstart.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 21,
+      "files": [
+        {
+          "path": ".agent/skills/openspec-apply-change/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 160,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/skills/openspec-archive-change/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 118,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/skills/openspec-explore/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 290,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/skills/openspec-propose/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 114,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/skills/openspec-sync-specs/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 148,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".agent/skills/openspec-update-change/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 86,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 86,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 101,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 78,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 138,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 97,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 121,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/change-classifier.test.ts",
+          "language": "typescript",
+          "sizeLines": 183,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/config-schema.test.ts",
+          "language": "typescript",
+          "sizeLines": 518,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/domain-normalize.test.ts",
+          "language": "typescript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/domain-persistence.test.ts",
+          "language": "typescript",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/domain-types.test.ts",
+          "language": "typescript",
+          "sizeLines": 141,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/embedding-search.test.ts",
+          "language": "typescript",
+          "sizeLines": 92,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/fingerprint.test.ts",
+          "language": "typescript",
+          "sizeLines": 427,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/framework-registry.test.ts",
+          "language": "typescript",
+          "sizeLines": 123,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/graph-freshness-timeout.test.ts",
+          "language": "typescript",
+          "sizeLines": 56,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/graph-freshness.integration.test.ts",
+          "language": "typescript",
+          "sizeLines": 485,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/ignore-filter.test.ts",
+          "language": "typescript",
+          "sizeLines": 207,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/ignore-generator.test.ts",
+          "language": "typescript",
+          "sizeLines": 389,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/language-lesson.test.ts",
+          "language": "typescript",
+          "sizeLines": 157,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".agent/skills/openspec-apply-change/SKILL.md": [],
+        ".agent/skills/openspec-archive-change/SKILL.md": [],
+        ".agent/skills/openspec-explore/SKILL.md": [],
+        ".agent/skills/openspec-propose/SKILL.md": [],
+        ".agent/skills/openspec-sync-specs/SKILL.md": [],
+        ".agent/skills/openspec-update-change/SKILL.md": [],
+        ".claude/skills/gitnexus/gitnexus-cli/SKILL.md": [],
+        ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md": [],
+        ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md": [],
+        ".claude/skills/gitnexus/gitnexus-guide/SKILL.md": [],
+        ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md": [],
+        ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md": [],
+        ".opencode/packages/core/src/__tests__/change-classifier.test.ts": [
+          ".opencode/packages/core/src/change-classifier.ts",
+          ".opencode/packages/core/src/fingerprint.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/config-schema.test.ts": [
+          ".opencode/packages/core/src/languages/configs/index.ts",
+          ".opencode/packages/core/src/languages/frameworks/index.ts",
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/domain-normalize.test.ts": [
+          ".opencode/packages/core/src/analyzer/normalize-graph.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/domain-persistence.test.ts": [
+          ".opencode/packages/core/src/persistence/index.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/domain-types.test.ts": [
+          ".opencode/packages/core/src/schema.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/embedding-search.test.ts": [
+          ".opencode/packages/core/src/embedding-search.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/fingerprint.test.ts": [
+          ".opencode/packages/core/src/fingerprint.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/framework-registry.test.ts": [
+          ".opencode/packages/core/src/languages/framework-registry.ts",
+          ".opencode/packages/core/src/languages/frameworks/django.ts",
+          ".opencode/packages/core/src/languages/frameworks/react.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/graph-freshness-timeout.test.ts": [
+          ".opencode/packages/core/src/staleness.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/graph-freshness.integration.test.ts": [
+          ".opencode/packages/core/src/staleness.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/ignore-filter.test.ts": [
+          ".opencode/packages/core/src/ignore-filter.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/ignore-generator.test.ts": [
+          ".opencode/packages/core/src/ignore-generator.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/language-lesson.test.ts": [
+          ".opencode/packages/core/src/analyzer/language-lesson.ts",
+          ".opencode/packages/core/src/languages/configs/typescript.ts",
+          ".opencode/packages/core/src/types.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 22,
+      "files": [
+        {
+          "path": ".opencode/packages/core/src/__tests__/language-registry.test.ts",
+          "language": "typescript",
+          "sizeLines": 207,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/layer-detector.test.ts",
+          "language": "typescript",
+          "sizeLines": 188,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/normalize-graph.test.ts",
+          "language": "typescript",
+          "sizeLines": 498,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/parsers.test.ts",
+          "language": "typescript",
+          "sizeLines": 629,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/plugin-discovery.test.ts",
+          "language": "typescript",
+          "sizeLines": 119,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/plugin-registry.test.ts",
+          "language": "typescript",
+          "sizeLines": 260,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/schema.test.ts",
+          "language": "typescript",
+          "sizeLines": 836,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/search.test.ts",
+          "language": "typescript",
+          "sizeLines": 158,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/staleness.test.ts",
+          "language": "typescript",
+          "sizeLines": 257,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/__tests__/tour-generator.test.ts",
+          "language": "typescript",
+          "sizeLines": 269,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/analyzer/graph-builder.test.ts",
+          "language": "typescript",
+          "sizeLines": 404,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/analyzer/graph-builder.ts",
+          "language": "typescript",
+          "sizeLines": 337,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/analyzer/language-lesson.ts",
+          "language": "typescript",
+          "sizeLines": 210,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/analyzer/layer-detector.ts",
+          "language": "typescript",
+          "sizeLines": 288,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/analyzer/llm-analyzer.test.ts",
+          "language": "typescript",
+          "sizeLines": 248,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/analyzer/llm-analyzer.ts",
+          "language": "typescript",
+          "sizeLines": 186,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/analyzer/normalize-graph.ts",
+          "language": "typescript",
+          "sizeLines": 329,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/analyzer/tour-generator.ts",
+          "language": "typescript",
+          "sizeLines": 301,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/change-classifier.ts",
+          "language": "typescript",
+          "sizeLines": 143,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/embedding-search.ts",
+          "language": "typescript",
+          "sizeLines": 118,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/__tests__/api-source.test.ts",
+          "language": "typescript",
+          "sizeLines": 45,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/__tests__/merge.test.ts",
+          "language": "typescript",
+          "sizeLines": 42,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/__tests__/parse-document.test.ts",
+          "language": "typescript",
+          "sizeLines": 60,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/__tests__/thumbnails.test.ts",
+          "language": "typescript",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/__tests__/tokens.test.ts",
+          "language": "typescript",
+          "sizeLines": 94,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/core/src/__tests__/language-registry.test.ts": [
+          ".opencode/packages/core/src/languages/configs/python.ts",
+          ".opencode/packages/core/src/languages/configs/typescript.ts",
+          ".opencode/packages/core/src/languages/language-registry.ts",
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/layer-detector.test.ts": [
+          ".opencode/packages/core/src/analyzer/layer-detector.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/normalize-graph.test.ts": [
+          ".opencode/packages/core/src/analyzer/normalize-graph.ts",
+          ".opencode/packages/core/src/schema.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/parsers.test.ts": [
+          ".opencode/packages/core/src/plugins/parsers/dockerfile-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/env-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/graphql-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/index.ts",
+          ".opencode/packages/core/src/plugins/parsers/json-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/makefile-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/markdown-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/protobuf-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/shell-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/sql-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/terraform-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/toml-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/yaml-parser.ts",
+          ".opencode/packages/core/src/plugins/registry.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/plugin-discovery.test.ts": [
+          ".opencode/packages/core/src/plugins/discovery.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/plugin-registry.test.ts": [
+          ".opencode/packages/core/src/plugins/parsers/index.ts",
+          ".opencode/packages/core/src/plugins/registry.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/schema.test.ts": [
+          ".opencode/packages/core/src/schema.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/search.test.ts": [
+          ".opencode/packages/core/src/search.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/staleness.test.ts": [
+          ".opencode/packages/core/src/staleness.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/__tests__/tour-generator.test.ts": [
+          ".opencode/packages/core/src/analyzer/tour-generator.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/analyzer/graph-builder.test.ts": [
+          ".opencode/packages/core/src/analyzer/graph-builder.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/analyzer/graph-builder.ts": [
+          ".opencode/packages/core/src/languages/language-registry.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/analyzer/language-lesson.ts": [
+          ".opencode/packages/core/src/languages/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/analyzer/layer-detector.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/analyzer/llm-analyzer.test.ts": [
+          ".opencode/packages/core/src/analyzer/llm-analyzer.ts"
+        ],
+        ".opencode/packages/core/src/analyzer/llm-analyzer.ts": [],
+        ".opencode/packages/core/src/analyzer/normalize-graph.ts": [],
+        ".opencode/packages/core/src/analyzer/tour-generator.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/change-classifier.ts": [
+          ".opencode/packages/core/src/fingerprint.ts"
+        ],
+        ".opencode/packages/core/src/embedding-search.ts": [
+          ".opencode/packages/core/src/search.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/figma/__tests__/api-source.test.ts": [
+          ".opencode/packages/core/src/figma/source/api-source.ts"
+        ],
+        ".opencode/packages/core/src/figma/__tests__/merge.test.ts": [
+          ".opencode/packages/core/src/figma/merge.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/figma/__tests__/parse-document.test.ts": [
+          ".opencode/packages/core/src/figma/parse/parse-document.ts",
+          ".opencode/packages/core/src/figma/source/types.ts"
+        ],
+        ".opencode/packages/core/src/figma/__tests__/thumbnails.test.ts": [
+          ".opencode/packages/core/src/figma/thumbnails.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/figma/__tests__/tokens.test.ts": [
+          ".opencode/packages/core/src/figma/parse/tokens.ts",
+          ".opencode/packages/core/src/figma/source/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 23,
+      "files": [
+        {
+          "path": ".opencode/packages/core/src/figma/index.ts",
+          "language": "typescript",
+          "sizeLines": 6,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/merge.ts",
+          "language": "typescript",
+          "sizeLines": 84,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/parse/parse-document.ts",
+          "language": "typescript",
+          "sizeLines": 100,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/parse/tokens.ts",
+          "language": "typescript",
+          "sizeLines": 72,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/source/api-source.ts",
+          "language": "typescript",
+          "sizeLines": 50,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/source/types.ts",
+          "language": "typescript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/figma/thumbnails.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/fingerprint.ts",
+          "language": "typescript",
+          "sizeLines": 385,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/ignore-filter.ts",
+          "language": "typescript",
+          "sizeLines": 119,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/ignore-generator.ts",
+          "language": "typescript",
+          "sizeLines": 253,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/index.ts",
+          "language": "typescript",
+          "sizeLines": 130,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/batch.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/c.ts",
+          "language": "typescript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/cpp.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/csharp.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/css.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/csv.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/dart.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/docker-compose.ts",
+          "language": "typescript",
+          "sizeLines": 15,
+          "fileCategory": "infra"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/dockerfile.ts",
+          "language": "typescript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/env.ts",
+          "language": "typescript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/github-actions.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/go.ts",
+          "language": "typescript",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/graphql.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/html.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/core/src/figma/index.ts": [],
+        ".opencode/packages/core/src/figma/merge.ts": [
+          ".opencode/packages/core/src/schema.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/figma/parse/parse-document.ts": [
+          ".opencode/packages/core/src/figma/source/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/figma/parse/tokens.ts": [
+          ".opencode/packages/core/src/figma/source/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/figma/source/api-source.ts": [
+          ".opencode/packages/core/src/figma/source/types.ts"
+        ],
+        ".opencode/packages/core/src/figma/source/types.ts": [],
+        ".opencode/packages/core/src/figma/thumbnails.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/fingerprint.ts": [
+          ".opencode/packages/core/src/plugins/registry.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/ignore-filter.ts": [
+          ".opencode/packages/core/src/persistence/index.ts"
+        ],
+        ".opencode/packages/core/src/ignore-generator.ts": [
+          ".opencode/packages/core/src/ignore-filter.ts"
+        ],
+        ".opencode/packages/core/src/index.ts": [],
+        ".opencode/packages/core/src/languages/configs/batch.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/c.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/cpp.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/csharp.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/css.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/csv.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/dart.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/docker-compose.ts": [],
+        ".opencode/packages/core/src/languages/configs/dockerfile.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/env.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/github-actions.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/go.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/graphql.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/html.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 24,
+      "files": [
+        {
+          "path": ".opencode/packages/core/src/languages/configs/index.ts",
+          "language": "typescript",
+          "sizeLines": 138,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/java.ts",
+          "language": "typescript",
+          "sizeLines": 33,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/javascript.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/jenkinsfile.ts",
+          "language": "typescript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/json-config.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/json-schema.ts",
+          "language": "typescript",
+          "sizeLines": 18,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/kotlin.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/kubernetes.ts",
+          "language": "typescript",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/lua.ts",
+          "language": "typescript",
+          "sizeLines": 23,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/makefile.ts",
+          "language": "typescript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/markdown.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/openapi.ts",
+          "language": "typescript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/php.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/plaintext.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/powershell.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/protobuf.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/python.ts",
+          "language": "typescript",
+          "sizeLines": 44,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/restructuredtext.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/ruby.ts",
+          "language": "typescript",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/rust.ts",
+          "language": "typescript",
+          "sizeLines": 31,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/scala.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/shell.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/sql.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/swift.ts",
+          "language": "typescript",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/terraform.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/core/src/languages/configs/index.ts": [
+          ".opencode/packages/core/src/languages/configs/batch.ts",
+          ".opencode/packages/core/src/languages/configs/c.ts",
+          ".opencode/packages/core/src/languages/configs/cpp.ts",
+          ".opencode/packages/core/src/languages/configs/csharp.ts",
+          ".opencode/packages/core/src/languages/configs/css.ts",
+          ".opencode/packages/core/src/languages/configs/csv.ts",
+          ".opencode/packages/core/src/languages/configs/dart.ts",
+          ".opencode/packages/core/src/languages/configs/docker-compose.ts",
+          ".opencode/packages/core/src/languages/configs/dockerfile.ts",
+          ".opencode/packages/core/src/languages/configs/env.ts",
+          ".opencode/packages/core/src/languages/configs/github-actions.ts",
+          ".opencode/packages/core/src/languages/configs/go.ts",
+          ".opencode/packages/core/src/languages/configs/graphql.ts",
+          ".opencode/packages/core/src/languages/configs/html.ts",
+          ".opencode/packages/core/src/languages/configs/java.ts",
+          ".opencode/packages/core/src/languages/configs/javascript.ts",
+          ".opencode/packages/core/src/languages/configs/jenkinsfile.ts",
+          ".opencode/packages/core/src/languages/configs/json-config.ts",
+          ".opencode/packages/core/src/languages/configs/json-schema.ts",
+          ".opencode/packages/core/src/languages/configs/kotlin.ts",
+          ".opencode/packages/core/src/languages/configs/kubernetes.ts",
+          ".opencode/packages/core/src/languages/configs/lua.ts",
+          ".opencode/packages/core/src/languages/configs/makefile.ts",
+          ".opencode/packages/core/src/languages/configs/markdown.ts",
+          ".opencode/packages/core/src/languages/configs/openapi.ts",
+          ".opencode/packages/core/src/languages/configs/php.ts",
+          ".opencode/packages/core/src/languages/configs/plaintext.ts",
+          ".opencode/packages/core/src/languages/configs/powershell.ts",
+          ".opencode/packages/core/src/languages/configs/protobuf.ts",
+          ".opencode/packages/core/src/languages/configs/python.ts",
+          ".opencode/packages/core/src/languages/configs/restructuredtext.ts",
+          ".opencode/packages/core/src/languages/configs/ruby.ts",
+          ".opencode/packages/core/src/languages/configs/rust.ts",
+          ".opencode/packages/core/src/languages/configs/scala.ts",
+          ".opencode/packages/core/src/languages/configs/shell.ts",
+          ".opencode/packages/core/src/languages/configs/sql.ts",
+          ".opencode/packages/core/src/languages/configs/swift.ts",
+          ".opencode/packages/core/src/languages/configs/terraform.ts",
+          ".opencode/packages/core/src/languages/configs/toml.ts",
+          ".opencode/packages/core/src/languages/configs/typescript.ts",
+          ".opencode/packages/core/src/languages/configs/xml.ts",
+          ".opencode/packages/core/src/languages/configs/yaml.ts",
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/java.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/javascript.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/jenkinsfile.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/json-config.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/json-schema.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/kotlin.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/kubernetes.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/lua.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/makefile.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/markdown.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/openapi.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/php.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/plaintext.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/powershell.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/protobuf.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/python.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/restructuredtext.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/ruby.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/rust.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/scala.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/shell.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/sql.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/swift.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/terraform.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 25,
+      "files": [
+        {
+          "path": ".opencode/packages/core/src/languages/configs/toml.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/typescript.ts",
+          "language": "typescript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/xml.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/configs/yaml.ts",
+          "language": "typescript",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/framework-registry.ts",
+          "language": "typescript",
+          "sizeLines": 86,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/django.ts",
+          "language": "typescript",
+          "sizeLines": 36,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/express.ts",
+          "language": "typescript",
+          "sizeLines": 26,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/fastapi.ts",
+          "language": "typescript",
+          "sizeLines": 25,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/flask.ts",
+          "language": "typescript",
+          "sizeLines": 31,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/gin.ts",
+          "language": "typescript",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/index.ts",
+          "language": "typescript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/nextjs.ts",
+          "language": "typescript",
+          "sizeLines": 23,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/rails.ts",
+          "language": "typescript",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/react.ts",
+          "language": "typescript",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/spring.ts",
+          "language": "typescript",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/frameworks/vue.ts",
+          "language": "typescript",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/index.ts",
+          "language": "typescript",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/language-registry.ts",
+          "language": "typescript",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/languages/types.ts",
+          "language": "typescript",
+          "sizeLines": 62,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/persistence/index.ts",
+          "language": "typescript",
+          "sizeLines": 197,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/persistence/persistence.test.ts",
+          "language": "typescript",
+          "sizeLines": 246,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/discovery.ts",
+          "language": "typescript",
+          "sizeLines": 68,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/cpp-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 696,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/csharp-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 704,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/dart-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 675,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/core/src/languages/configs/toml.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/typescript.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/xml.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/configs/yaml.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/framework-registry.ts": [
+          ".opencode/packages/core/src/languages/frameworks/index.ts",
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/django.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/express.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/fastapi.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/flask.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/gin.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/index.ts": [
+          ".opencode/packages/core/src/languages/frameworks/django.ts",
+          ".opencode/packages/core/src/languages/frameworks/express.ts",
+          ".opencode/packages/core/src/languages/frameworks/fastapi.ts",
+          ".opencode/packages/core/src/languages/frameworks/flask.ts",
+          ".opencode/packages/core/src/languages/frameworks/gin.ts",
+          ".opencode/packages/core/src/languages/frameworks/nextjs.ts",
+          ".opencode/packages/core/src/languages/frameworks/rails.ts",
+          ".opencode/packages/core/src/languages/frameworks/react.ts",
+          ".opencode/packages/core/src/languages/frameworks/spring.ts",
+          ".opencode/packages/core/src/languages/frameworks/vue.ts",
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/nextjs.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/rails.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/react.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/spring.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/frameworks/vue.ts": [
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/index.ts": [],
+        ".opencode/packages/core/src/languages/language-registry.ts": [
+          ".opencode/packages/core/src/languages/configs/index.ts",
+          ".opencode/packages/core/src/languages/types.ts"
+        ],
+        ".opencode/packages/core/src/languages/types.ts": [],
+        ".opencode/packages/core/src/persistence/index.ts": [
+          ".opencode/packages/core/src/fingerprint.ts",
+          ".opencode/packages/core/src/schema.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/persistence/persistence.test.ts": [
+          ".opencode/packages/core/src/fingerprint.ts",
+          ".opencode/packages/core/src/persistence/index.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/discovery.ts": [
+          ".opencode/packages/core/src/languages/configs/index.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/cpp-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/cpp-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/csharp-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/csharp-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/dart-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/dart-extractor.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 26,
+      "files": [
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/go-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 599,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/java-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 603,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/kotlin-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 364,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/php-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 676,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/python-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 659,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/ruby-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 688,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/rust-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 755,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/scala-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 537,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/swift-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 464,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/__tests__/typescript-extractor.test.ts",
+          "language": "typescript",
+          "sizeLines": 88,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 52,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/cpp-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 501,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/csharp-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 528,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/dart-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 736,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/go-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 402,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/index.ts",
+          "language": "typescript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/java-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 463,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/kotlin-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 425,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/php-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 461,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/python-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 353,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/ruby-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 420,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/rust-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 509,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/scala-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 604,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/swift-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 722,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/types.ts",
+          "language": "typescript",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/core/src/plugins/extractors/__tests__/go-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/go-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/java-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/java-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/kotlin-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/kotlin-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/php-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/php-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/python-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/python-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/ruby-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/ruby-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/rust-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/rust-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/scala-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/scala-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/swift-extractor.test.ts": [
+          ".opencode/packages/core/src/languages/configs/swift.ts",
+          ".opencode/packages/core/src/plugins/extractors/swift-extractor.ts",
+          ".opencode/packages/core/src/plugins/tree-sitter-plugin.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/__tests__/typescript-extractor.test.ts": [
+          ".opencode/packages/core/src/plugins/extractors/typescript-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/base-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/cpp-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/csharp-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/dart-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/go-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/index.ts": [
+          ".opencode/packages/core/src/plugins/extractors/cpp-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/csharp-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/dart-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/go-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/java-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/kotlin-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/php-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/python-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/ruby-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/rust-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/scala-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/swift-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/plugins/extractors/typescript-extractor.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/java-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/kotlin-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/php-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/python-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/ruby-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/rust-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/scala-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/swift-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/extractors/types.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 27,
+      "files": [
+        {
+          "path": ".opencode/packages/core/src/plugins/extractors/typescript-extractor.ts",
+          "language": "typescript",
+          "sizeLines": 499,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/dockerfile-parser.ts",
+          "language": "typescript",
+          "sizeLines": 86,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/env-parser.ts",
+          "language": "typescript",
+          "sizeLines": 41,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/graphql-parser.ts",
+          "language": "typescript",
+          "sizeLines": 122,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/index.ts",
+          "language": "typescript",
+          "sizeLines": 44,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/json-parser.ts",
+          "language": "typescript",
+          "sizeLines": 136,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/makefile-parser.ts",
+          "language": "typescript",
+          "sizeLines": 51,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/markdown-parser.ts",
+          "language": "typescript",
+          "sizeLines": 78,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/protobuf-parser.ts",
+          "language": "typescript",
+          "sizeLines": 141,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/shell-parser.ts",
+          "language": "typescript",
+          "sizeLines": 86,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/sql-parser.ts",
+          "language": "typescript",
+          "sizeLines": 102,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/terraform-parser.ts",
+          "language": "typescript",
+          "sizeLines": 130,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/toml-parser.ts",
+          "language": "typescript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/parsers/yaml-parser.ts",
+          "language": "typescript",
+          "sizeLines": 106,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/registry.ts",
+          "language": "typescript",
+          "sizeLines": 95,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/tree-sitter-plugin.test.ts",
+          "language": "typescript",
+          "sizeLines": 373,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/plugins/tree-sitter-plugin.ts",
+          "language": "typescript",
+          "sizeLines": 347,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/schema.ts",
+          "language": "typescript",
+          "sizeLines": 727,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/search.ts",
+          "language": "typescript",
+          "sizeLines": 65,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/staleness.ts",
+          "language": "typescript",
+          "sizeLines": 508,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/types.test.ts",
+          "language": "typescript",
+          "sizeLines": 203,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/src/types.ts",
+          "language": "typescript",
+          "sizeLines": 228,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/core/tsconfig.json",
+          "language": "json",
+          "sizeLines": 19,
+          "fileCategory": "config"
+        },
+        {
+          "path": ".opencode/packages/core/vitest.config.ts",
+          "language": "typescript",
+          "sizeLines": 7,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/public/knowledge-graph.json",
+          "language": "json",
+          "sizeLines": 3087,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/core/src/plugins/extractors/typescript-extractor.ts": [
+          ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/dockerfile-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/env-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/graphql-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/index.ts": [
+          ".opencode/packages/core/src/plugins/parsers/dockerfile-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/env-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/graphql-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/json-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/makefile-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/markdown-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/protobuf-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/shell-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/sql-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/terraform-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/toml-parser.ts",
+          ".opencode/packages/core/src/plugins/parsers/yaml-parser.ts",
+          ".opencode/packages/core/src/plugins/registry.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/json-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/makefile-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/markdown-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/protobuf-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/shell-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/sql-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/terraform-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/toml-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/parsers/yaml-parser.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/registry.ts": [
+          ".opencode/packages/core/src/languages/language-registry.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/plugins/tree-sitter-plugin.test.ts": [
+          ".opencode/packages/core/src/plugins/tree-sitter-plugin.ts"
+        ],
+        ".opencode/packages/core/src/plugins/tree-sitter-plugin.ts": [
+          ".opencode/packages/core/src/languages/types.ts",
+          ".opencode/packages/core/src/plugins/extractors/index.ts",
+          ".opencode/packages/core/src/plugins/extractors/types.ts",
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/schema.ts": [],
+        ".opencode/packages/core/src/search.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/staleness.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/types.test.ts": [
+          ".opencode/packages/core/src/types.ts"
+        ],
+        ".opencode/packages/core/src/types.ts": [],
+        ".opencode/packages/core/tsconfig.json": [],
+        ".opencode/packages/core/vitest.config.ts": [],
+        ".opencode/packages/dashboard/public/knowledge-graph.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 28,
+      "files": [
+        {
+          "path": ".opencode/packages/dashboard/scripts/benchmark-aggregations.mjs",
+          "language": "javascript",
+          "sizeLines": 99,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/scripts/benchmark-layout.mjs",
+          "language": "javascript",
+          "sizeLines": 80,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/App.tsx",
+          "language": "typescript",
+          "sizeLines": 773,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/__tests__/allNodeTypes.test.ts",
+          "language": "typescript",
+          "sizeLines": 56,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/__tests__/edgeCategories.test.ts",
+          "language": "typescript",
+          "sizeLines": 62,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/__tests__/freshness.test.ts",
+          "language": "typescript",
+          "sizeLines": 288,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/__tests__/store-navigation.test.ts",
+          "language": "typescript",
+          "sizeLines": 109,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/__tests__/vite-staleness.test.ts",
+          "language": "typescript",
+          "sizeLines": 266,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/Breadcrumb.tsx",
+          "language": "typescript",
+          "sizeLines": 40,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/CodeViewer.tsx",
+          "language": "typescript",
+          "sizeLines": 350,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/ContainerNode.tsx",
+          "language": "typescript",
+          "sizeLines": 101,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/CustomNode.tsx",
+          "language": "typescript",
+          "sizeLines": 202,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/DiffToggle.tsx",
+          "language": "typescript",
+          "sizeLines": 66,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/DomainClusterNode.tsx",
+          "language": "typescript",
+          "sizeLines": 66,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/DomainGraphView.tsx",
+          "language": "typescript",
+          "sizeLines": 279,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/ExportMenu.tsx",
+          "language": "typescript",
+          "sizeLines": 279,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/FileExplorer.tsx",
+          "language": "typescript",
+          "sizeLines": 214,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/FilterPanel.tsx",
+          "language": "typescript",
+          "sizeLines": 219,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/FlowNode.tsx",
+          "language": "typescript",
+          "sizeLines": 52,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/GraphView.tsx",
+          "language": "typescript",
+          "sizeLines": 1603,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/KeyboardShortcutsHelp.tsx",
+          "language": "typescript",
+          "sizeLines": 105,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/KnowledgeGraphView.tsx",
+          "language": "typescript",
+          "sizeLines": 420,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/LayerClusterNode.tsx",
+          "language": "typescript",
+          "sizeLines": 104,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/LayerLegend.tsx",
+          "language": "typescript",
+          "sizeLines": 72,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/LearnPanel.tsx",
+          "language": "typescript",
+          "sizeLines": 230,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/dashboard/scripts/benchmark-aggregations.mjs": [],
+        ".opencode/packages/dashboard/scripts/benchmark-layout.mjs": [],
+        ".opencode/packages/dashboard/src/App.tsx": [
+          ".opencode/packages/dashboard/src/components/DiffToggle.tsx",
+          ".opencode/packages/dashboard/src/components/DomainGraphView.tsx",
+          ".opencode/packages/dashboard/src/components/ExportMenu.tsx",
+          ".opencode/packages/dashboard/src/components/FileExplorer.tsx",
+          ".opencode/packages/dashboard/src/components/FilterPanel.tsx",
+          ".opencode/packages/dashboard/src/components/GraphView.tsx",
+          ".opencode/packages/dashboard/src/components/KnowledgeGraphView.tsx",
+          ".opencode/packages/dashboard/src/components/LayerLegend.tsx",
+          ".opencode/packages/dashboard/src/components/MobileLayout.tsx",
+          ".opencode/packages/dashboard/src/components/NodeInfo.tsx",
+          ".opencode/packages/dashboard/src/components/PersonaSelector.tsx",
+          ".opencode/packages/dashboard/src/components/ProjectOverview.tsx",
+          ".opencode/packages/dashboard/src/components/SearchBar.tsx",
+          ".opencode/packages/dashboard/src/components/StalenessBanner.tsx",
+          ".opencode/packages/dashboard/src/components/ThemePicker.tsx",
+          ".opencode/packages/dashboard/src/components/TokenGate.tsx",
+          ".opencode/packages/dashboard/src/components/WarningBanner.tsx",
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/freshness.ts",
+          ".opencode/packages/dashboard/src/hooks/useIsMobile.ts",
+          ".opencode/packages/dashboard/src/hooks/useKeyboardShortcuts.ts",
+          ".opencode/packages/dashboard/src/store.ts",
+          ".opencode/packages/dashboard/src/themes/index.ts"
+        ],
+        ".opencode/packages/dashboard/src/__tests__/allNodeTypes.test.ts": [
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/__tests__/edgeCategories.test.ts": [
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/__tests__/freshness.test.ts": [
+          ".opencode/packages/dashboard/src/freshness.ts"
+        ],
+        ".opencode/packages/dashboard/src/__tests__/store-navigation.test.ts": [
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/__tests__/vite-staleness.test.ts": [
+          ".opencode/packages/dashboard/src/freshness.ts",
+          ".opencode/packages/dashboard/vite.config.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/Breadcrumb.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/CodeViewer.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/ContainerNode.tsx": [
+          ".opencode/packages/dashboard/src/components/LayerLegend.tsx"
+        ],
+        ".opencode/packages/dashboard/src/components/CustomNode.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx"
+        ],
+        ".opencode/packages/dashboard/src/components/DiffToggle.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/DomainClusterNode.tsx": [
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/DomainGraphView.tsx": [
+          ".opencode/packages/dashboard/src/components/DomainClusterNode.tsx",
+          ".opencode/packages/dashboard/src/components/FlowNode.tsx",
+          ".opencode/packages/dashboard/src/components/StepNode.tsx",
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts",
+          ".opencode/packages/dashboard/src/utils/elk-layout.ts",
+          ".opencode/packages/dashboard/src/utils/layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/ExportMenu.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts",
+          ".opencode/packages/dashboard/src/utils/filters.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/FileExplorer.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/FilterPanel.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/FlowNode.tsx": [
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/GraphView.tsx": [
+          ".opencode/packages/dashboard/src/components/Breadcrumb.tsx",
+          ".opencode/packages/dashboard/src/components/ContainerNode.tsx",
+          ".opencode/packages/dashboard/src/components/CustomNode.tsx",
+          ".opencode/packages/dashboard/src/components/LayerClusterNode.tsx",
+          ".opencode/packages/dashboard/src/components/PortalNode.tsx",
+          ".opencode/packages/dashboard/src/store.ts",
+          ".opencode/packages/dashboard/src/themes/index.ts",
+          ".opencode/packages/dashboard/src/utils/containers.ts",
+          ".opencode/packages/dashboard/src/utils/edgeAggregation.ts",
+          ".opencode/packages/dashboard/src/utils/elk-layout.ts",
+          ".opencode/packages/dashboard/src/utils/layerStats.ts",
+          ".opencode/packages/dashboard/src/utils/layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/KeyboardShortcutsHelp.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/hooks/useKeyboardShortcuts.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/KnowledgeGraphView.tsx": [
+          ".opencode/packages/dashboard/src/components/CustomNode.tsx",
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts",
+          ".opencode/packages/dashboard/src/utils/force-layout-client.ts",
+          ".opencode/packages/dashboard/src/utils/force-layout.ts",
+          ".opencode/packages/dashboard/src/utils/layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/LayerClusterNode.tsx": [
+          ".opencode/packages/dashboard/src/components/LayerLegend.tsx"
+        ],
+        ".opencode/packages/dashboard/src/components/LayerLegend.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/LearnPanel.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 29,
+      "files": [
+        {
+          "path": ".opencode/packages/dashboard/src/components/MobileBottomNav.tsx",
+          "language": "typescript",
+          "sizeLines": 71,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/MobileDrawer.tsx",
+          "language": "typescript",
+          "sizeLines": 266,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/MobileLayout.tsx",
+          "language": "typescript",
+          "sizeLines": 240,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/NodeInfo.tsx",
+          "language": "typescript",
+          "sizeLines": 560,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/NodeTooltip.tsx",
+          "language": "typescript",
+          "sizeLines": 124,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/OnboardingOverlay.tsx",
+          "language": "typescript",
+          "sizeLines": 256,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/PathFinderModal.tsx",
+          "language": "typescript",
+          "sizeLines": 311,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/PersonaSelector.tsx",
+          "language": "typescript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/PortalNode.tsx",
+          "language": "typescript",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/ProjectOverview.tsx",
+          "language": "typescript",
+          "sizeLines": 222,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/SearchBar.tsx",
+          "language": "typescript",
+          "sizeLines": 191,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/StalenessBanner.tsx",
+          "language": "typescript",
+          "sizeLines": 228,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/StepNode.tsx",
+          "language": "typescript",
+          "sizeLines": 53,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/ThemePicker.tsx",
+          "language": "typescript",
+          "sizeLines": 180,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/TokenGate.tsx",
+          "language": "typescript",
+          "sizeLines": 79,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/WarningBanner.tsx",
+          "language": "typescript",
+          "sizeLines": 253,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/__tests__/StalenessBanner.test.ts",
+          "language": "typescript",
+          "sizeLines": 169,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/components/__tests__/structuralVisibleTypes.test.ts",
+          "language": "typescript",
+          "sizeLines": 91,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          "language": "typescript",
+          "sizeLines": 43,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/freshness.ts",
+          "language": "typescript",
+          "sizeLines": 248,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/hooks/useIsMobile.ts",
+          "language": "typescript",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/hooks/useKeyboardShortcuts.ts",
+          "language": "typescript",
+          "sizeLines": 71,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/index.css",
+          "language": "css",
+          "sizeLines": 265,
+          "fileCategory": "markup"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/locales/en.ts",
+          "language": "typescript",
+          "sizeLines": 310,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/locales/index.ts",
+          "language": "typescript",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/dashboard/src/components/MobileBottomNav.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx"
+        ],
+        ".opencode/packages/dashboard/src/components/MobileDrawer.tsx": [
+          ".opencode/packages/dashboard/src/components/DiffToggle.tsx",
+          ".opencode/packages/dashboard/src/components/ExportMenu.tsx",
+          ".opencode/packages/dashboard/src/components/FilterPanel.tsx",
+          ".opencode/packages/dashboard/src/components/LayerLegend.tsx",
+          ".opencode/packages/dashboard/src/components/PersonaSelector.tsx",
+          ".opencode/packages/dashboard/src/components/ThemePicker.tsx",
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/MobileLayout.tsx": [
+          ".opencode/packages/dashboard/src/components/DomainGraphView.tsx",
+          ".opencode/packages/dashboard/src/components/FileExplorer.tsx",
+          ".opencode/packages/dashboard/src/components/GraphView.tsx",
+          ".opencode/packages/dashboard/src/components/KnowledgeGraphView.tsx",
+          ".opencode/packages/dashboard/src/components/MobileBottomNav.tsx",
+          ".opencode/packages/dashboard/src/components/MobileDrawer.tsx",
+          ".opencode/packages/dashboard/src/components/NodeInfo.tsx",
+          ".opencode/packages/dashboard/src/components/ProjectOverview.tsx",
+          ".opencode/packages/dashboard/src/components/SearchBar.tsx",
+          ".opencode/packages/dashboard/src/components/StalenessBanner.tsx",
+          ".opencode/packages/dashboard/src/components/WarningBanner.tsx",
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/freshness.ts",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/NodeInfo.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/NodeTooltip.tsx": [
+          ".opencode/packages/dashboard/src/components/CustomNode.tsx"
+        ],
+        ".opencode/packages/dashboard/src/components/OnboardingOverlay.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx"
+        ],
+        ".opencode/packages/dashboard/src/components/PathFinderModal.tsx": [
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/PersonaSelector.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/PortalNode.tsx": [
+          ".opencode/packages/dashboard/src/components/LayerLegend.tsx"
+        ],
+        ".opencode/packages/dashboard/src/components/ProjectOverview.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/SearchBar.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/StalenessBanner.tsx": [
+          ".opencode/packages/dashboard/src/freshness.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/StepNode.tsx": [
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/ThemePicker.tsx": [
+          ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+          ".opencode/packages/dashboard/src/themes/index.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/TokenGate.tsx": [],
+        ".opencode/packages/dashboard/src/components/WarningBanner.tsx": [],
+        ".opencode/packages/dashboard/src/components/__tests__/StalenessBanner.test.ts": [
+          ".opencode/packages/dashboard/src/components/StalenessBanner.tsx",
+          ".opencode/packages/dashboard/src/freshness.ts"
+        ],
+        ".opencode/packages/dashboard/src/components/__tests__/structuralVisibleTypes.test.ts": [
+          ".opencode/packages/dashboard/src/components/GraphView.tsx"
+        ],
+        ".opencode/packages/dashboard/src/contexts/I18nContext.tsx": [
+          ".opencode/packages/dashboard/src/locales/index.ts"
+        ],
+        ".opencode/packages/dashboard/src/freshness.ts": [],
+        ".opencode/packages/dashboard/src/hooks/useIsMobile.ts": [],
+        ".opencode/packages/dashboard/src/hooks/useKeyboardShortcuts.ts": [],
+        ".opencode/packages/dashboard/src/index.css": [],
+        ".opencode/packages/dashboard/src/locales/en.ts": [],
+        ".opencode/packages/dashboard/src/locales/index.ts": [
+          ".opencode/packages/dashboard/src/locales/en.ts",
+          ".opencode/packages/dashboard/src/locales/ja.ts",
+          ".opencode/packages/dashboard/src/locales/ko.ts",
+          ".opencode/packages/dashboard/src/locales/ru.ts",
+          ".opencode/packages/dashboard/src/locales/zh-TW.ts",
+          ".opencode/packages/dashboard/src/locales/zh.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 30,
+      "files": [
+        {
+          "path": ".opencode/packages/dashboard/src/locales/ja.ts",
+          "language": "typescript",
+          "sizeLines": 310,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/locales/ko.ts",
+          "language": "typescript",
+          "sizeLines": 310,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/locales/ru.ts",
+          "language": "typescript",
+          "sizeLines": 310,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/locales/zh-TW.ts",
+          "language": "typescript",
+          "sizeLines": 310,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/locales/zh.ts",
+          "language": "typescript",
+          "sizeLines": 310,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/main.tsx",
+          "language": "typescript",
+          "sizeLines": 10,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/store.ts",
+          "language": "typescript",
+          "sizeLines": 797,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/themes/ThemeContext.tsx",
+          "language": "typescript",
+          "sizeLines": 106,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/themes/index.ts",
+          "language": "typescript",
+          "sizeLines": 5,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/themes/presets.ts",
+          "language": "typescript",
+          "sizeLines": 183,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/themes/theme-engine.ts",
+          "language": "typescript",
+          "sizeLines": 65,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/themes/types.ts",
+          "language": "typescript",
+          "sizeLines": 36,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/__tests__/containers.test.ts",
+          "language": "typescript",
+          "sizeLines": 131,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/__tests__/edgeAggregation.test.ts",
+          "language": "typescript",
+          "sizeLines": 79,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/__tests__/elk-layout.test.ts",
+          "language": "typescript",
+          "sizeLines": 106,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/__tests__/filters.test.ts",
+          "language": "typescript",
+          "sizeLines": 196,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/__tests__/force-layout-client.test.ts",
+          "language": "typescript",
+          "sizeLines": 97,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/__tests__/force-layout.test.ts",
+          "language": "typescript",
+          "sizeLines": 76,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/__tests__/layerStats.test.ts",
+          "language": "typescript",
+          "sizeLines": 118,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/__tests__/smoke.test.ts",
+          "language": "typescript",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/containers.ts",
+          "language": "typescript",
+          "sizeLines": 156,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/edgeAggregation.ts",
+          "language": "typescript",
+          "sizeLines": 208,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/elk-layout.ts",
+          "language": "typescript",
+          "sizeLines": 244,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/filters.ts",
+          "language": "typescript",
+          "sizeLines": 97,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/force-layout-client.ts",
+          "language": "typescript",
+          "sizeLines": 135,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/dashboard/src/locales/ja.ts": [],
+        ".opencode/packages/dashboard/src/locales/ko.ts": [],
+        ".opencode/packages/dashboard/src/locales/ru.ts": [],
+        ".opencode/packages/dashboard/src/locales/zh-TW.ts": [],
+        ".opencode/packages/dashboard/src/locales/zh.ts": [],
+        ".opencode/packages/dashboard/src/main.tsx": [
+          ".opencode/packages/dashboard/src/App.tsx",
+          ".opencode/packages/dashboard/src/index.css"
+        ],
+        ".opencode/packages/dashboard/src/store.ts": [],
+        ".opencode/packages/dashboard/src/themes/ThemeContext.tsx": [
+          ".opencode/packages/dashboard/src/themes/presets.ts",
+          ".opencode/packages/dashboard/src/themes/theme-engine.ts",
+          ".opencode/packages/dashboard/src/themes/types.ts"
+        ],
+        ".opencode/packages/dashboard/src/themes/index.ts": [],
+        ".opencode/packages/dashboard/src/themes/presets.ts": [
+          ".opencode/packages/dashboard/src/themes/types.ts"
+        ],
+        ".opencode/packages/dashboard/src/themes/theme-engine.ts": [
+          ".opencode/packages/dashboard/src/themes/presets.ts",
+          ".opencode/packages/dashboard/src/themes/types.ts"
+        ],
+        ".opencode/packages/dashboard/src/themes/types.ts": [],
+        ".opencode/packages/dashboard/src/utils/__tests__/containers.test.ts": [
+          ".opencode/packages/dashboard/src/utils/containers.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/__tests__/edgeAggregation.test.ts": [
+          ".opencode/packages/dashboard/src/utils/edgeAggregation.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/__tests__/elk-layout.test.ts": [
+          ".opencode/packages/dashboard/src/utils/elk-layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/__tests__/filters.test.ts": [
+          ".opencode/packages/dashboard/src/store.ts",
+          ".opencode/packages/dashboard/src/utils/filters.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/__tests__/force-layout-client.test.ts": [
+          ".opencode/packages/dashboard/src/utils/force-layout-client.ts",
+          ".opencode/packages/dashboard/src/utils/force-layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/__tests__/force-layout.test.ts": [
+          ".opencode/packages/dashboard/src/utils/force-layout-client.ts",
+          ".opencode/packages/dashboard/src/utils/force-layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/__tests__/layerStats.test.ts": [
+          ".opencode/packages/dashboard/src/utils/layerStats.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/__tests__/smoke.test.ts": [],
+        ".opencode/packages/dashboard/src/utils/containers.ts": [
+          ".opencode/packages/dashboard/src/utils/louvain.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/edgeAggregation.ts": [],
+        ".opencode/packages/dashboard/src/utils/elk-layout.ts": [
+          ".opencode/packages/dashboard/src/utils/layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/filters.ts": [
+          ".opencode/packages/dashboard/src/store.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/force-layout-client.ts": [
+          ".opencode/packages/dashboard/src/utils/force-layout.ts"
+        ]
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 31,
+      "files": [
+        {
+          "path": ".opencode/packages/dashboard/src/utils/force-layout.ts",
+          "language": "typescript",
+          "sizeLines": 134,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/force-layout.worker.ts",
+          "language": "typescript",
+          "sizeLines": 24,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/layerStats.ts",
+          "language": "typescript",
+          "sizeLines": 39,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/layout.ts",
+          "language": "typescript",
+          "sizeLines": 146,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/layout.worker.ts",
+          "language": "typescript",
+          "sizeLines": 47,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/utils/louvain.ts",
+          "language": "typescript",
+          "sizeLines": 55,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/src/vite-env.d.ts",
+          "language": "typescript",
+          "sizeLines": 1,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/vite.config.demo.ts",
+          "language": "typescript",
+          "sizeLines": 49,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/dashboard/vite.config.ts",
+          "language": "typescript",
+          "sizeLines": 479,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/tree-sitter-dart-wasm/BUILD.md",
+          "language": "markdown",
+          "sizeLines": 47,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/packages/tree-sitter-dart-wasm/tree-sitter-dart.wasm",
+          "language": "wasm",
+          "sizeLines": 2679,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/tree-sitter-swift-wasm/.swift-grammar-pin",
+          "language": "swift",
+          "sizeLines": 1,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/tree-sitter-swift-wasm/BUILD.md",
+          "language": "markdown",
+          "sizeLines": 48,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/packages/tree-sitter-swift-wasm/tree-sitter-swift.wasm",
+          "language": "wasm",
+          "sizeLines": 6069,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/viewer/README.md",
+          "language": "markdown",
+          "sizeLines": 26,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/packages/viewer/bin/viewer.mjs",
+          "language": "javascript",
+          "sizeLines": 391,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/packages/viewer/build.mjs",
+          "language": "javascript",
+          "sizeLines": 34,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/pnpm-workspace.yaml",
+          "language": "yaml",
+          "sizeLines": 18,
+          "fileCategory": "config"
+        },
+        {
+          "path": ".opencode/skills/openspec-apply-change/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 160,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/openspec-archive-change/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 118,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/openspec-explore/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 290,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/openspec-propose/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 114,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/openspec-sync-specs/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 148,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/openspec-update-change/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 86,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand-chat/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 70,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/packages/dashboard/src/utils/force-layout.ts": [],
+        ".opencode/packages/dashboard/src/utils/force-layout.worker.ts": [
+          ".opencode/packages/dashboard/src/utils/force-layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/layerStats.ts": [],
+        ".opencode/packages/dashboard/src/utils/layout.ts": [
+          ".opencode/packages/dashboard/src/utils/elk-layout.ts"
+        ],
+        ".opencode/packages/dashboard/src/utils/layout.worker.ts": [],
+        ".opencode/packages/dashboard/src/utils/louvain.ts": [],
+        ".opencode/packages/dashboard/src/vite-env.d.ts": [],
+        ".opencode/packages/dashboard/vite.config.demo.ts": [],
+        ".opencode/packages/dashboard/vite.config.ts": [
+          ".opencode/packages/core/src/staleness.ts"
+        ],
+        ".opencode/packages/tree-sitter-dart-wasm/BUILD.md": [],
+        ".opencode/packages/tree-sitter-dart-wasm/tree-sitter-dart.wasm": [],
+        ".opencode/packages/tree-sitter-swift-wasm/.swift-grammar-pin": [],
+        ".opencode/packages/tree-sitter-swift-wasm/BUILD.md": [],
+        ".opencode/packages/tree-sitter-swift-wasm/tree-sitter-swift.wasm": [],
+        ".opencode/packages/viewer/README.md": [],
+        ".opencode/packages/viewer/bin/viewer.mjs": [],
+        ".opencode/packages/viewer/build.mjs": [],
+        ".opencode/pnpm-workspace.yaml": [],
+        ".opencode/skills/openspec-apply-change/SKILL.md": [],
+        ".opencode/skills/openspec-archive-change/SKILL.md": [],
+        ".opencode/skills/openspec-explore/SKILL.md": [],
+        ".opencode/skills/openspec-propose/SKILL.md": [],
+        ".opencode/skills/openspec-sync-specs/SKILL.md": [],
+        ".opencode/skills/openspec-update-change/SKILL.md": [],
+        ".opencode/skills/understand-chat/SKILL.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 32,
+      "files": [
+        {
+          "path": ".opencode/skills/understand-dashboard/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 155,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand-diff/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 85,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand-domain/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 160,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand-domain/extract-domain-context.py",
+          "language": "python",
+          "sizeLines": 435,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand-explain/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 73,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand-figma/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 69,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand-figma/figma-merge.mjs",
+          "language": "javascript",
+          "sizeLines": 43,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand-figma/figma-scan.mjs",
+          "language": "javascript",
+          "sizeLines": 105,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand-knowledge/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 137,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand-knowledge/merge-knowledge-graph.py",
+          "language": "python",
+          "sizeLines": 426,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand-knowledge/parse-knowledge-base.py",
+          "language": "python",
+          "sizeLines": 563,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand-onboard/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 70,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 858,
+          "fileCategory": "docs"
+        },
+        {
+          "path": ".opencode/skills/understand/build-fingerprints.mjs",
+          "language": "javascript",
+          "sizeLines": 93,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand/compute-batches.mjs",
+          "language": "javascript",
+          "sizeLines": 670,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand/extract-import-map.mjs",
+          "language": "javascript",
+          "sizeLines": 1991,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand/extract-structure-result.mjs",
+          "language": "javascript",
+          "sizeLines": 358,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand/extract-structure.mjs",
+          "language": "javascript",
+          "sizeLines": 170,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand/generate-ignore.mjs",
+          "language": "javascript",
+          "sizeLines": 69,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand/merge-batch-graphs.py",
+          "language": "python",
+          "sizeLines": 1248,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand/merge-subdomain-graphs.py",
+          "language": "python",
+          "sizeLines": 404,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".opencode/skills/understand/scan-project.mjs",
+          "language": "javascript",
+          "sizeLines": 913,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/alembic/README",
+          "language": "unknown",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/alembic/env.py",
+          "language": "python",
+          "sizeLines": 88,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/alembic/script.py.mako",
+          "language": "mako",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".opencode/skills/understand-dashboard/SKILL.md": [],
+        ".opencode/skills/understand-diff/SKILL.md": [],
+        ".opencode/skills/understand-domain/SKILL.md": [],
+        ".opencode/skills/understand-domain/extract-domain-context.py": [],
+        ".opencode/skills/understand-explain/SKILL.md": [],
+        ".opencode/skills/understand-figma/SKILL.md": [],
+        ".opencode/skills/understand-figma/figma-merge.mjs": [],
+        ".opencode/skills/understand-figma/figma-scan.mjs": [],
+        ".opencode/skills/understand-knowledge/SKILL.md": [],
+        ".opencode/skills/understand-knowledge/merge-knowledge-graph.py": [],
+        ".opencode/skills/understand-knowledge/parse-knowledge-base.py": [],
+        ".opencode/skills/understand-onboard/SKILL.md": [],
+        ".opencode/skills/understand/SKILL.md": [],
+        ".opencode/skills/understand/build-fingerprints.mjs": [],
+        ".opencode/skills/understand/compute-batches.mjs": [],
+        ".opencode/skills/understand/extract-import-map.mjs": [],
+        ".opencode/skills/understand/extract-structure-result.mjs": [],
+        ".opencode/skills/understand/extract-structure.mjs": [
+          ".opencode/skills/understand/extract-structure-result.mjs"
+        ],
+        ".opencode/skills/understand/generate-ignore.mjs": [],
+        ".opencode/skills/understand/merge-batch-graphs.py": [],
+        ".opencode/skills/understand/merge-subdomain-graphs.py": [],
+        ".opencode/skills/understand/scan-project.mjs": [],
+        "backend/alembic/README": [],
+        "backend/alembic/env.py": [
+          "backend/app/core/config.py",
+          "backend/app/core/database.py"
+        ],
+        "backend/alembic/script.py.mako": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 33,
+      "files": [
+        {
+          "path": "backend/alembic/versions/ce3e0c013c1f_initial_migration.py",
+          "language": "python",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app.db",
+          "language": "db",
+          "sizeLines": 4,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/api/__init__.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/api/router.py",
+          "language": "python",
+          "sizeLines": 7,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/api/v1/__init__.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/api/v1/endpoints/__init__.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/api/v1/endpoints/health.py",
+          "language": "python",
+          "sizeLines": 8,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/core/__init__.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/core/config.py",
+          "language": "python",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/core/database.py",
+          "language": "python",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/core/security.py",
+          "language": "python",
+          "sizeLines": 25,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/app/main.py",
+          "language": "python",
+          "sizeLines": 52,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/tests/__init__.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/tests/conftest.py",
+          "language": "python",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/tests/test_api_cors.py",
+          "language": "python",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/tests/test_api_errors.py",
+          "language": "python",
+          "sizeLines": 11,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/tests/test_api_health.py",
+          "language": "python",
+          "sizeLines": 13,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/tests/test_config.py",
+          "language": "python",
+          "sizeLines": 23,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/tests/test_database.py",
+          "language": "python",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/App.vue",
+          "language": "vue",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/__tests__/__init__.ts",
+          "language": "typescript",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/__tests__/components/App.spec.ts",
+          "language": "typescript",
+          "sizeLines": 32,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/__tests__/router/index.spec.ts",
+          "language": "typescript",
+          "sizeLines": 48,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/__tests__/services/api.spec.ts",
+          "language": "typescript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/__tests__/setup.ts",
+          "language": "typescript",
+          "sizeLines": 9,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "backend/alembic/versions/ce3e0c013c1f_initial_migration.py": [],
+        "backend/app.db": [],
+        "backend/app/api/__init__.py": [],
+        "backend/app/api/router.py": [
+          "backend/app/api/v1/endpoints/__init__.py",
+          "backend/app/api/v1/endpoints/health.py"
+        ],
+        "backend/app/api/v1/__init__.py": [],
+        "backend/app/api/v1/endpoints/__init__.py": [],
+        "backend/app/api/v1/endpoints/health.py": [],
+        "backend/app/core/__init__.py": [],
+        "backend/app/core/config.py": [],
+        "backend/app/core/database.py": [
+          "backend/app/core/config.py"
+        ],
+        "backend/app/core/security.py": [
+          "backend/app/core/config.py"
+        ],
+        "backend/app/main.py": [
+          "backend/app/api/router.py",
+          "backend/app/core/config.py"
+        ],
+        "backend/tests/__init__.py": [],
+        "backend/tests/conftest.py": [
+          "backend/app/core/config.py",
+          "backend/app/core/database.py",
+          "backend/app/main.py"
+        ],
+        "backend/tests/test_api_cors.py": [],
+        "backend/tests/test_api_errors.py": [],
+        "backend/tests/test_api_health.py": [],
+        "backend/tests/test_config.py": [
+          "backend/app/core/config.py"
+        ],
+        "backend/tests/test_database.py": [
+          "backend/app/core/config.py",
+          "backend/app/core/database.py"
+        ],
+        "frontend/src/App.vue": [],
+        "frontend/src/__tests__/__init__.ts": [],
+        "frontend/src/__tests__/components/App.spec.ts": [
+          "frontend/src/App.vue"
+        ],
+        "frontend/src/__tests__/router/index.spec.ts": [],
+        "frontend/src/__tests__/services/api.spec.ts": [],
+        "frontend/src/__tests__/setup.ts": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 34,
+      "files": [
+        {
+          "path": "frontend/src/__tests__/stores/theme.spec.ts",
+          "language": "typescript",
+          "sizeLines": 38,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/main.ts",
+          "language": "typescript",
+          "sizeLines": 6,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/plugins/vuetify.ts",
+          "language": "typescript",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/router/index.ts",
+          "language": "typescript",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/services/api.ts",
+          "language": "typescript",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/stores/theme.ts",
+          "language": "typescript",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/vite-env.d.ts",
+          "language": "typescript",
+          "sizeLines": 7,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/vite.config.ts",
+          "language": "typescript",
+          "sizeLines": 10,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/vitest.config.ts",
+          "language": "typescript",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/specs/backend-api-integration-tests/spec.md",
+          "language": "markdown",
+          "sizeLines": 41,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/specs/backend-unit-tests/spec.md",
+          "language": "markdown",
+          "sizeLines": 30,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/specs/ci-test-integration/spec.md",
+          "language": "markdown",
+          "sizeLines": 25,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/specs/frontend-component-tests/spec.md",
+          "language": "markdown",
+          "sizeLines": 26,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/specs/frontend-router-tests/spec.md",
+          "language": "markdown",
+          "sizeLines": 23,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/add-tests-for-all-features/specs/frontend-state-management-tests/spec.md",
+          "language": "markdown",
+          "sizeLines": 26,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/archive/2026-07-23-fix-alembic-configuration/specs/alembic-container-setup/spec.md",
+          "language": "markdown",
+          "sizeLines": 36,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/specs/alembic-migrations/spec.md",
+          "language": "markdown",
+          "sizeLines": 44,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/specs/api-versioning/spec.md",
+          "language": "markdown",
+          "sizeLines": 36,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/specs/core-config/spec.md",
+          "language": "markdown",
+          "sizeLines": 46,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/specs/cors-middleware/spec.md",
+          "language": "markdown",
+          "sizeLines": 44,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/specs/database-layer/spec.md",
+          "language": "markdown",
+          "sizeLines": 41,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/enhance-fastapi-backend/specs/error-handling/spec.md",
+          "language": "markdown",
+          "sizeLines": 37,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/fix-pinia-typescript-conflict/specs/typescript-version/spec.md",
+          "language": "markdown",
+          "sizeLines": 20,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/setup-project-skeleton/specs/backend-service/spec.md",
+          "language": "markdown",
+          "sizeLines": 22,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/changes/setup-project-skeleton/specs/docker-orchestration/spec.md",
+          "language": "markdown",
+          "sizeLines": 29,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "frontend/src/__tests__/stores/theme.spec.ts": [
+          "frontend/src/stores/theme.ts"
+        ],
+        "frontend/src/main.ts": [
+          "frontend/src/App.vue",
+          "frontend/src/plugins/vuetify.ts",
+          "frontend/src/router/index.ts"
+        ],
+        "frontend/src/plugins/vuetify.ts": [],
+        "frontend/src/router/index.ts": [
+          "frontend/src/App.vue"
+        ],
+        "frontend/src/services/api.ts": [],
+        "frontend/src/stores/theme.ts": [],
+        "frontend/src/vite-env.d.ts": [],
+        "frontend/vite.config.ts": [],
+        "frontend/vitest.config.ts": [
+          "frontend/vite.config.ts"
+        ],
+        "openspec/changes/add-tests-for-all-features/specs/backend-api-integration-tests/spec.md": [],
+        "openspec/changes/add-tests-for-all-features/specs/backend-unit-tests/spec.md": [],
+        "openspec/changes/add-tests-for-all-features/specs/ci-test-integration/spec.md": [],
+        "openspec/changes/add-tests-for-all-features/specs/frontend-component-tests/spec.md": [],
+        "openspec/changes/add-tests-for-all-features/specs/frontend-router-tests/spec.md": [],
+        "openspec/changes/add-tests-for-all-features/specs/frontend-state-management-tests/spec.md": [],
+        "openspec/changes/archive/2026-07-23-fix-alembic-configuration/specs/alembic-container-setup/spec.md": [],
+        "openspec/changes/enhance-fastapi-backend/specs/alembic-migrations/spec.md": [],
+        "openspec/changes/enhance-fastapi-backend/specs/api-versioning/spec.md": [],
+        "openspec/changes/enhance-fastapi-backend/specs/core-config/spec.md": [],
+        "openspec/changes/enhance-fastapi-backend/specs/cors-middleware/spec.md": [],
+        "openspec/changes/enhance-fastapi-backend/specs/database-layer/spec.md": [],
+        "openspec/changes/enhance-fastapi-backend/specs/error-handling/spec.md": [],
+        "openspec/changes/fix-pinia-typescript-conflict/specs/typescript-version/spec.md": [],
+        "openspec/changes/setup-project-skeleton/specs/backend-service/spec.md": [],
+        "openspec/changes/setup-project-skeleton/specs/docker-orchestration/spec.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 35,
+      "files": [
+        {
+          "path": "openspec/changes/setup-project-skeleton/specs/frontend-app/spec.md",
+          "language": "markdown",
+          "sizeLines": 30,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "openspec/config.yaml",
+          "language": "yaml",
+          "sizeLines": 20,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "openspec/changes/setup-project-skeleton/specs/frontend-app/spec.md": [],
+        "openspec/config.yaml": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

@@ -1,0 +1,1182 @@
+{
+  "scriptCompleted": true,
+  "stats": {
+    "filesScanned": 462,
+    "filesWithImports": 223,
+    "totalEdges": 487
+  },
+  "importMap": {
+    ".agent/skills/openspec-apply-change/SKILL.md": [],
+    ".agent/skills/openspec-archive-change/SKILL.md": [],
+    ".agent/skills/openspec-explore/SKILL.md": [],
+    ".agent/skills/openspec-propose/SKILL.md": [],
+    ".agent/skills/openspec-sync-specs/SKILL.md": [],
+    ".agent/skills/openspec-update-change/SKILL.md": [],
+    ".agent/workflows/opsx-apply.md": [],
+    ".agent/workflows/opsx-archive.md": [],
+    ".agent/workflows/opsx-explore.md": [],
+    ".agent/workflows/opsx-propose.md": [],
+    ".agent/workflows/opsx-sync.md": [],
+    ".agent/workflows/opsx-update.md": [],
+    ".claude/skills/gitnexus/gitnexus-cli/SKILL.md": [],
+    ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md": [],
+    ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md": [],
+    ".claude/skills/gitnexus/gitnexus-guide/SKILL.md": [],
+    ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md": [],
+    ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md": [],
+    ".env.example": [],
+    ".github/workflows/openwiki-update.yml": [],
+    ".opencode/agents/architecture-analyzer.md": [],
+    ".opencode/agents/article-analyzer.md": [],
+    ".opencode/agents/assemble-reviewer.md": [],
+    ".opencode/agents/design-analyzer.md": [],
+    ".opencode/agents/domain-analyzer.md": [],
+    ".opencode/agents/file-analyzer.md": [],
+    ".opencode/agents/graph-reviewer.md": [],
+    ".opencode/agents/knowledge-graph-guide.md": [],
+    ".opencode/agents/project-scanner.md": [],
+    ".opencode/agents/tour-builder.md": [],
+    ".opencode/commands/opsx-apply.md": [],
+    ".opencode/commands/opsx-archive.md": [],
+    ".opencode/commands/opsx-explore.md": [],
+    ".opencode/commands/opsx-propose.md": [],
+    ".opencode/commands/opsx-sync.md": [],
+    ".opencode/commands/opsx-update.md": [],
+    ".opencode/packages/core/src/__tests__/change-classifier.test.ts": [
+      ".opencode/packages/core/src/change-classifier.ts",
+      ".opencode/packages/core/src/fingerprint.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/config-schema.test.ts": [
+      ".opencode/packages/core/src/languages/configs/index.ts",
+      ".opencode/packages/core/src/languages/frameworks/index.ts",
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/domain-normalize.test.ts": [
+      ".opencode/packages/core/src/analyzer/normalize-graph.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/domain-persistence.test.ts": [
+      ".opencode/packages/core/src/persistence/index.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/domain-types.test.ts": [
+      ".opencode/packages/core/src/schema.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/embedding-search.test.ts": [
+      ".opencode/packages/core/src/embedding-search.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/fingerprint.test.ts": [
+      ".opencode/packages/core/src/fingerprint.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/framework-registry.test.ts": [
+      ".opencode/packages/core/src/languages/framework-registry.ts",
+      ".opencode/packages/core/src/languages/frameworks/django.ts",
+      ".opencode/packages/core/src/languages/frameworks/react.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/graph-freshness-timeout.test.ts": [
+      ".opencode/packages/core/src/staleness.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/graph-freshness.integration.test.ts": [
+      ".opencode/packages/core/src/staleness.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/ignore-filter.test.ts": [
+      ".opencode/packages/core/src/ignore-filter.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/ignore-generator.test.ts": [
+      ".opencode/packages/core/src/ignore-generator.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/language-lesson.test.ts": [
+      ".opencode/packages/core/src/analyzer/language-lesson.ts",
+      ".opencode/packages/core/src/languages/configs/typescript.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/language-registry.test.ts": [
+      ".opencode/packages/core/src/languages/configs/python.ts",
+      ".opencode/packages/core/src/languages/configs/typescript.ts",
+      ".opencode/packages/core/src/languages/language-registry.ts",
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/layer-detector.test.ts": [
+      ".opencode/packages/core/src/analyzer/layer-detector.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/normalize-graph.test.ts": [
+      ".opencode/packages/core/src/analyzer/normalize-graph.ts",
+      ".opencode/packages/core/src/schema.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/parsers.test.ts": [
+      ".opencode/packages/core/src/plugins/parsers/dockerfile-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/env-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/graphql-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/index.ts",
+      ".opencode/packages/core/src/plugins/parsers/json-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/makefile-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/markdown-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/protobuf-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/shell-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/sql-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/terraform-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/toml-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/yaml-parser.ts",
+      ".opencode/packages/core/src/plugins/registry.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/plugin-discovery.test.ts": [
+      ".opencode/packages/core/src/plugins/discovery.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/plugin-registry.test.ts": [
+      ".opencode/packages/core/src/plugins/parsers/index.ts",
+      ".opencode/packages/core/src/plugins/registry.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/schema.test.ts": [
+      ".opencode/packages/core/src/schema.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/search.test.ts": [
+      ".opencode/packages/core/src/search.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/staleness.test.ts": [
+      ".opencode/packages/core/src/staleness.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/__tests__/tour-generator.test.ts": [
+      ".opencode/packages/core/src/analyzer/tour-generator.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/analyzer/graph-builder.test.ts": [
+      ".opencode/packages/core/src/analyzer/graph-builder.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/analyzer/graph-builder.ts": [
+      ".opencode/packages/core/src/languages/language-registry.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/analyzer/language-lesson.ts": [
+      ".opencode/packages/core/src/languages/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/analyzer/layer-detector.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/analyzer/llm-analyzer.test.ts": [
+      ".opencode/packages/core/src/analyzer/llm-analyzer.ts"
+    ],
+    ".opencode/packages/core/src/analyzer/llm-analyzer.ts": [],
+    ".opencode/packages/core/src/analyzer/normalize-graph.ts": [],
+    ".opencode/packages/core/src/analyzer/tour-generator.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/change-classifier.ts": [
+      ".opencode/packages/core/src/fingerprint.ts"
+    ],
+    ".opencode/packages/core/src/embedding-search.ts": [
+      ".opencode/packages/core/src/search.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/__tests__/api-source.test.ts": [
+      ".opencode/packages/core/src/figma/source/api-source.ts"
+    ],
+    ".opencode/packages/core/src/figma/__tests__/merge.test.ts": [
+      ".opencode/packages/core/src/figma/merge.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/__tests__/parse-document.test.ts": [
+      ".opencode/packages/core/src/figma/parse/parse-document.ts",
+      ".opencode/packages/core/src/figma/source/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/__tests__/thumbnails.test.ts": [
+      ".opencode/packages/core/src/figma/thumbnails.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/__tests__/tokens.test.ts": [
+      ".opencode/packages/core/src/figma/parse/tokens.ts",
+      ".opencode/packages/core/src/figma/source/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/index.ts": [],
+    ".opencode/packages/core/src/figma/merge.ts": [
+      ".opencode/packages/core/src/schema.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/parse/parse-document.ts": [
+      ".opencode/packages/core/src/figma/source/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/parse/tokens.ts": [
+      ".opencode/packages/core/src/figma/source/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/source/api-source.ts": [
+      ".opencode/packages/core/src/figma/source/types.ts"
+    ],
+    ".opencode/packages/core/src/figma/source/types.ts": [],
+    ".opencode/packages/core/src/figma/thumbnails.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/fingerprint.ts": [
+      ".opencode/packages/core/src/plugins/registry.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/ignore-filter.ts": [
+      ".opencode/packages/core/src/persistence/index.ts"
+    ],
+    ".opencode/packages/core/src/ignore-generator.ts": [
+      ".opencode/packages/core/src/ignore-filter.ts"
+    ],
+    ".opencode/packages/core/src/index.ts": [],
+    ".opencode/packages/core/src/languages/configs/batch.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/c.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/cpp.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/csharp.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/css.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/csv.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/dart.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/docker-compose.ts": [],
+    ".opencode/packages/core/src/languages/configs/dockerfile.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/env.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/github-actions.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/go.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/graphql.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/html.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/index.ts": [
+      ".opencode/packages/core/src/languages/configs/batch.ts",
+      ".opencode/packages/core/src/languages/configs/c.ts",
+      ".opencode/packages/core/src/languages/configs/cpp.ts",
+      ".opencode/packages/core/src/languages/configs/csharp.ts",
+      ".opencode/packages/core/src/languages/configs/css.ts",
+      ".opencode/packages/core/src/languages/configs/csv.ts",
+      ".opencode/packages/core/src/languages/configs/dart.ts",
+      ".opencode/packages/core/src/languages/configs/docker-compose.ts",
+      ".opencode/packages/core/src/languages/configs/dockerfile.ts",
+      ".opencode/packages/core/src/languages/configs/env.ts",
+      ".opencode/packages/core/src/languages/configs/github-actions.ts",
+      ".opencode/packages/core/src/languages/configs/go.ts",
+      ".opencode/packages/core/src/languages/configs/graphql.ts",
+      ".opencode/packages/core/src/languages/configs/html.ts",
+      ".opencode/packages/core/src/languages/configs/java.ts",
+      ".opencode/packages/core/src/languages/configs/javascript.ts",
+      ".opencode/packages/core/src/languages/configs/jenkinsfile.ts",
+      ".opencode/packages/core/src/languages/configs/json-config.ts",
+      ".opencode/packages/core/src/languages/configs/json-schema.ts",
+      ".opencode/packages/core/src/languages/configs/kotlin.ts",
+      ".opencode/packages/core/src/languages/configs/kubernetes.ts",
+      ".opencode/packages/core/src/languages/configs/lua.ts",
+      ".opencode/packages/core/src/languages/configs/makefile.ts",
+      ".opencode/packages/core/src/languages/configs/markdown.ts",
+      ".opencode/packages/core/src/languages/configs/openapi.ts",
+      ".opencode/packages/core/src/languages/configs/php.ts",
+      ".opencode/packages/core/src/languages/configs/plaintext.ts",
+      ".opencode/packages/core/src/languages/configs/powershell.ts",
+      ".opencode/packages/core/src/languages/configs/protobuf.ts",
+      ".opencode/packages/core/src/languages/configs/python.ts",
+      ".opencode/packages/core/src/languages/configs/restructuredtext.ts",
+      ".opencode/packages/core/src/languages/configs/ruby.ts",
+      ".opencode/packages/core/src/languages/configs/rust.ts",
+      ".opencode/packages/core/src/languages/configs/scala.ts",
+      ".opencode/packages/core/src/languages/configs/shell.ts",
+      ".opencode/packages/core/src/languages/configs/sql.ts",
+      ".opencode/packages/core/src/languages/configs/swift.ts",
+      ".opencode/packages/core/src/languages/configs/terraform.ts",
+      ".opencode/packages/core/src/languages/configs/toml.ts",
+      ".opencode/packages/core/src/languages/configs/typescript.ts",
+      ".opencode/packages/core/src/languages/configs/xml.ts",
+      ".opencode/packages/core/src/languages/configs/yaml.ts",
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/java.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/javascript.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/jenkinsfile.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/json-config.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/json-schema.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/kotlin.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/kubernetes.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/lua.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/makefile.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/markdown.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/openapi.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/php.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/plaintext.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/powershell.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/protobuf.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/python.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/restructuredtext.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/ruby.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/rust.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/scala.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/shell.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/sql.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/swift.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/terraform.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/toml.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/typescript.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/xml.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/configs/yaml.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/framework-registry.ts": [
+      ".opencode/packages/core/src/languages/frameworks/index.ts",
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/django.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/express.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/fastapi.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/flask.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/gin.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/index.ts": [
+      ".opencode/packages/core/src/languages/frameworks/django.ts",
+      ".opencode/packages/core/src/languages/frameworks/express.ts",
+      ".opencode/packages/core/src/languages/frameworks/fastapi.ts",
+      ".opencode/packages/core/src/languages/frameworks/flask.ts",
+      ".opencode/packages/core/src/languages/frameworks/gin.ts",
+      ".opencode/packages/core/src/languages/frameworks/nextjs.ts",
+      ".opencode/packages/core/src/languages/frameworks/rails.ts",
+      ".opencode/packages/core/src/languages/frameworks/react.ts",
+      ".opencode/packages/core/src/languages/frameworks/spring.ts",
+      ".opencode/packages/core/src/languages/frameworks/vue.ts",
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/nextjs.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/rails.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/react.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/spring.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/frameworks/vue.ts": [
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/index.ts": [],
+    ".opencode/packages/core/src/languages/language-registry.ts": [
+      ".opencode/packages/core/src/languages/configs/index.ts",
+      ".opencode/packages/core/src/languages/types.ts"
+    ],
+    ".opencode/packages/core/src/languages/types.ts": [],
+    ".opencode/packages/core/src/persistence/index.ts": [
+      ".opencode/packages/core/src/fingerprint.ts",
+      ".opencode/packages/core/src/schema.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/persistence/persistence.test.ts": [
+      ".opencode/packages/core/src/fingerprint.ts",
+      ".opencode/packages/core/src/persistence/index.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/discovery.ts": [
+      ".opencode/packages/core/src/languages/configs/index.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/cpp-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/cpp-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/csharp-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/csharp-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/dart-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/dart-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/go-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/go-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/java-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/java-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/kotlin-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/kotlin-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/php-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/php-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/python-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/python-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/ruby-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/ruby-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/rust-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/rust-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/scala-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/scala-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/swift-extractor.test.ts": [
+      ".opencode/packages/core/src/languages/configs/swift.ts",
+      ".opencode/packages/core/src/plugins/extractors/swift-extractor.ts",
+      ".opencode/packages/core/src/plugins/tree-sitter-plugin.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/__tests__/typescript-extractor.test.ts": [
+      ".opencode/packages/core/src/plugins/extractors/typescript-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/base-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/cpp-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/csharp-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/dart-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/go-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/index.ts": [
+      ".opencode/packages/core/src/plugins/extractors/cpp-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/csharp-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/dart-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/go-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/java-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/kotlin-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/php-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/python-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/ruby-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/rust-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/scala-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/swift-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/plugins/extractors/typescript-extractor.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/java-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/kotlin-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/php-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/python-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/ruby-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/rust-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/scala-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/swift-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/types.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/extractors/typescript-extractor.ts": [
+      ".opencode/packages/core/src/plugins/extractors/base-extractor.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/dockerfile-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/env-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/graphql-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/index.ts": [
+      ".opencode/packages/core/src/plugins/parsers/dockerfile-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/env-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/graphql-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/json-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/makefile-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/markdown-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/protobuf-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/shell-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/sql-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/terraform-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/toml-parser.ts",
+      ".opencode/packages/core/src/plugins/parsers/yaml-parser.ts",
+      ".opencode/packages/core/src/plugins/registry.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/json-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/makefile-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/markdown-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/protobuf-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/shell-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/sql-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/terraform-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/toml-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/parsers/yaml-parser.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/registry.ts": [
+      ".opencode/packages/core/src/languages/language-registry.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/plugins/tree-sitter-plugin.test.ts": [
+      ".opencode/packages/core/src/plugins/tree-sitter-plugin.ts"
+    ],
+    ".opencode/packages/core/src/plugins/tree-sitter-plugin.ts": [
+      ".opencode/packages/core/src/languages/types.ts",
+      ".opencode/packages/core/src/plugins/extractors/index.ts",
+      ".opencode/packages/core/src/plugins/extractors/types.ts",
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/schema.ts": [],
+    ".opencode/packages/core/src/search.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/staleness.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/types.test.ts": [
+      ".opencode/packages/core/src/types.ts"
+    ],
+    ".opencode/packages/core/src/types.ts": [],
+    ".opencode/packages/core/tsconfig.json": [],
+    ".opencode/packages/core/vitest.config.ts": [],
+    ".opencode/packages/dashboard/index.html": [],
+    ".opencode/packages/dashboard/public/knowledge-graph.json": [],
+    ".opencode/packages/dashboard/scripts/benchmark-aggregations.mjs": [],
+    ".opencode/packages/dashboard/scripts/benchmark-layout.mjs": [],
+    ".opencode/packages/dashboard/src/App.tsx": [
+      ".opencode/packages/dashboard/src/components/DiffToggle.tsx",
+      ".opencode/packages/dashboard/src/components/DomainGraphView.tsx",
+      ".opencode/packages/dashboard/src/components/ExportMenu.tsx",
+      ".opencode/packages/dashboard/src/components/FileExplorer.tsx",
+      ".opencode/packages/dashboard/src/components/FilterPanel.tsx",
+      ".opencode/packages/dashboard/src/components/GraphView.tsx",
+      ".opencode/packages/dashboard/src/components/KnowledgeGraphView.tsx",
+      ".opencode/packages/dashboard/src/components/LayerLegend.tsx",
+      ".opencode/packages/dashboard/src/components/MobileLayout.tsx",
+      ".opencode/packages/dashboard/src/components/NodeInfo.tsx",
+      ".opencode/packages/dashboard/src/components/PersonaSelector.tsx",
+      ".opencode/packages/dashboard/src/components/ProjectOverview.tsx",
+      ".opencode/packages/dashboard/src/components/SearchBar.tsx",
+      ".opencode/packages/dashboard/src/components/StalenessBanner.tsx",
+      ".opencode/packages/dashboard/src/components/ThemePicker.tsx",
+      ".opencode/packages/dashboard/src/components/TokenGate.tsx",
+      ".opencode/packages/dashboard/src/components/WarningBanner.tsx",
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/freshness.ts",
+      ".opencode/packages/dashboard/src/hooks/useIsMobile.ts",
+      ".opencode/packages/dashboard/src/hooks/useKeyboardShortcuts.ts",
+      ".opencode/packages/dashboard/src/store.ts",
+      ".opencode/packages/dashboard/src/themes/index.ts"
+    ],
+    ".opencode/packages/dashboard/src/__tests__/allNodeTypes.test.ts": [
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/__tests__/edgeCategories.test.ts": [
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/__tests__/freshness.test.ts": [
+      ".opencode/packages/dashboard/src/freshness.ts"
+    ],
+    ".opencode/packages/dashboard/src/__tests__/store-navigation.test.ts": [
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/__tests__/vite-staleness.test.ts": [
+      ".opencode/packages/dashboard/src/freshness.ts",
+      ".opencode/packages/dashboard/vite.config.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/Breadcrumb.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/CodeViewer.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/ContainerNode.tsx": [
+      ".opencode/packages/dashboard/src/components/LayerLegend.tsx"
+    ],
+    ".opencode/packages/dashboard/src/components/CustomNode.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx"
+    ],
+    ".opencode/packages/dashboard/src/components/DiffToggle.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/DomainClusterNode.tsx": [
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/DomainGraphView.tsx": [
+      ".opencode/packages/dashboard/src/components/DomainClusterNode.tsx",
+      ".opencode/packages/dashboard/src/components/FlowNode.tsx",
+      ".opencode/packages/dashboard/src/components/StepNode.tsx",
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts",
+      ".opencode/packages/dashboard/src/utils/elk-layout.ts",
+      ".opencode/packages/dashboard/src/utils/layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/ExportMenu.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts",
+      ".opencode/packages/dashboard/src/utils/filters.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/FileExplorer.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/FilterPanel.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/FlowNode.tsx": [
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/GraphView.tsx": [
+      ".opencode/packages/dashboard/src/components/Breadcrumb.tsx",
+      ".opencode/packages/dashboard/src/components/ContainerNode.tsx",
+      ".opencode/packages/dashboard/src/components/CustomNode.tsx",
+      ".opencode/packages/dashboard/src/components/LayerClusterNode.tsx",
+      ".opencode/packages/dashboard/src/components/PortalNode.tsx",
+      ".opencode/packages/dashboard/src/store.ts",
+      ".opencode/packages/dashboard/src/themes/index.ts",
+      ".opencode/packages/dashboard/src/utils/containers.ts",
+      ".opencode/packages/dashboard/src/utils/edgeAggregation.ts",
+      ".opencode/packages/dashboard/src/utils/elk-layout.ts",
+      ".opencode/packages/dashboard/src/utils/layerStats.ts",
+      ".opencode/packages/dashboard/src/utils/layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/KeyboardShortcutsHelp.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/hooks/useKeyboardShortcuts.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/KnowledgeGraphView.tsx": [
+      ".opencode/packages/dashboard/src/components/CustomNode.tsx",
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts",
+      ".opencode/packages/dashboard/src/utils/force-layout-client.ts",
+      ".opencode/packages/dashboard/src/utils/force-layout.ts",
+      ".opencode/packages/dashboard/src/utils/layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/LayerClusterNode.tsx": [
+      ".opencode/packages/dashboard/src/components/LayerLegend.tsx"
+    ],
+    ".opencode/packages/dashboard/src/components/LayerLegend.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/LearnPanel.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/MobileBottomNav.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx"
+    ],
+    ".opencode/packages/dashboard/src/components/MobileDrawer.tsx": [
+      ".opencode/packages/dashboard/src/components/DiffToggle.tsx",
+      ".opencode/packages/dashboard/src/components/ExportMenu.tsx",
+      ".opencode/packages/dashboard/src/components/FilterPanel.tsx",
+      ".opencode/packages/dashboard/src/components/LayerLegend.tsx",
+      ".opencode/packages/dashboard/src/components/PersonaSelector.tsx",
+      ".opencode/packages/dashboard/src/components/ThemePicker.tsx",
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/MobileLayout.tsx": [
+      ".opencode/packages/dashboard/src/components/DomainGraphView.tsx",
+      ".opencode/packages/dashboard/src/components/FileExplorer.tsx",
+      ".opencode/packages/dashboard/src/components/GraphView.tsx",
+      ".opencode/packages/dashboard/src/components/KnowledgeGraphView.tsx",
+      ".opencode/packages/dashboard/src/components/MobileBottomNav.tsx",
+      ".opencode/packages/dashboard/src/components/MobileDrawer.tsx",
+      ".opencode/packages/dashboard/src/components/NodeInfo.tsx",
+      ".opencode/packages/dashboard/src/components/ProjectOverview.tsx",
+      ".opencode/packages/dashboard/src/components/SearchBar.tsx",
+      ".opencode/packages/dashboard/src/components/StalenessBanner.tsx",
+      ".opencode/packages/dashboard/src/components/WarningBanner.tsx",
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/freshness.ts",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/NodeInfo.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/NodeTooltip.tsx": [
+      ".opencode/packages/dashboard/src/components/CustomNode.tsx"
+    ],
+    ".opencode/packages/dashboard/src/components/OnboardingOverlay.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx"
+    ],
+    ".opencode/packages/dashboard/src/components/PathFinderModal.tsx": [
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/PersonaSelector.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/PortalNode.tsx": [
+      ".opencode/packages/dashboard/src/components/LayerLegend.tsx"
+    ],
+    ".opencode/packages/dashboard/src/components/ProjectOverview.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/SearchBar.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/StalenessBanner.tsx": [
+      ".opencode/packages/dashboard/src/freshness.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/StepNode.tsx": [
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/ThemePicker.tsx": [
+      ".opencode/packages/dashboard/src/contexts/I18nContext.tsx",
+      ".opencode/packages/dashboard/src/themes/index.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/TokenGate.tsx": [],
+    ".opencode/packages/dashboard/src/components/WarningBanner.tsx": [],
+    ".opencode/packages/dashboard/src/components/__tests__/StalenessBanner.test.ts": [
+      ".opencode/packages/dashboard/src/components/StalenessBanner.tsx",
+      ".opencode/packages/dashboard/src/freshness.ts"
+    ],
+    ".opencode/packages/dashboard/src/components/__tests__/structuralVisibleTypes.test.ts": [
+      ".opencode/packages/dashboard/src/components/GraphView.tsx"
+    ],
+    ".opencode/packages/dashboard/src/contexts/I18nContext.tsx": [
+      ".opencode/packages/dashboard/src/locales/index.ts"
+    ],
+    ".opencode/packages/dashboard/src/freshness.ts": [],
+    ".opencode/packages/dashboard/src/hooks/useIsMobile.ts": [],
+    ".opencode/packages/dashboard/src/hooks/useKeyboardShortcuts.ts": [],
+    ".opencode/packages/dashboard/src/index.css": [],
+    ".opencode/packages/dashboard/src/locales/en.ts": [],
+    ".opencode/packages/dashboard/src/locales/index.ts": [
+      ".opencode/packages/dashboard/src/locales/en.ts",
+      ".opencode/packages/dashboard/src/locales/ja.ts",
+      ".opencode/packages/dashboard/src/locales/ko.ts",
+      ".opencode/packages/dashboard/src/locales/ru.ts",
+      ".opencode/packages/dashboard/src/locales/zh-TW.ts",
+      ".opencode/packages/dashboard/src/locales/zh.ts"
+    ],
+    ".opencode/packages/dashboard/src/locales/ja.ts": [],
+    ".opencode/packages/dashboard/src/locales/ko.ts": [],
+    ".opencode/packages/dashboard/src/locales/ru.ts": [],
+    ".opencode/packages/dashboard/src/locales/zh-TW.ts": [],
+    ".opencode/packages/dashboard/src/locales/zh.ts": [],
+    ".opencode/packages/dashboard/src/main.tsx": [
+      ".opencode/packages/dashboard/src/App.tsx",
+      ".opencode/packages/dashboard/src/index.css"
+    ],
+    ".opencode/packages/dashboard/src/store.ts": [],
+    ".opencode/packages/dashboard/src/themes/ThemeContext.tsx": [
+      ".opencode/packages/dashboard/src/themes/presets.ts",
+      ".opencode/packages/dashboard/src/themes/theme-engine.ts",
+      ".opencode/packages/dashboard/src/themes/types.ts"
+    ],
+    ".opencode/packages/dashboard/src/themes/index.ts": [],
+    ".opencode/packages/dashboard/src/themes/presets.ts": [
+      ".opencode/packages/dashboard/src/themes/types.ts"
+    ],
+    ".opencode/packages/dashboard/src/themes/theme-engine.ts": [
+      ".opencode/packages/dashboard/src/themes/presets.ts",
+      ".opencode/packages/dashboard/src/themes/types.ts"
+    ],
+    ".opencode/packages/dashboard/src/themes/types.ts": [],
+    ".opencode/packages/dashboard/src/utils/__tests__/containers.test.ts": [
+      ".opencode/packages/dashboard/src/utils/containers.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/__tests__/edgeAggregation.test.ts": [
+      ".opencode/packages/dashboard/src/utils/edgeAggregation.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/__tests__/elk-layout.test.ts": [
+      ".opencode/packages/dashboard/src/utils/elk-layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/__tests__/filters.test.ts": [
+      ".opencode/packages/dashboard/src/store.ts",
+      ".opencode/packages/dashboard/src/utils/filters.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/__tests__/force-layout-client.test.ts": [
+      ".opencode/packages/dashboard/src/utils/force-layout-client.ts",
+      ".opencode/packages/dashboard/src/utils/force-layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/__tests__/force-layout.test.ts": [
+      ".opencode/packages/dashboard/src/utils/force-layout-client.ts",
+      ".opencode/packages/dashboard/src/utils/force-layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/__tests__/layerStats.test.ts": [
+      ".opencode/packages/dashboard/src/utils/layerStats.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/__tests__/smoke.test.ts": [],
+    ".opencode/packages/dashboard/src/utils/containers.ts": [
+      ".opencode/packages/dashboard/src/utils/louvain.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/edgeAggregation.ts": [],
+    ".opencode/packages/dashboard/src/utils/elk-layout.ts": [
+      ".opencode/packages/dashboard/src/utils/layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/filters.ts": [
+      ".opencode/packages/dashboard/src/store.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/force-layout-client.ts": [
+      ".opencode/packages/dashboard/src/utils/force-layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/force-layout.ts": [],
+    ".opencode/packages/dashboard/src/utils/force-layout.worker.ts": [
+      ".opencode/packages/dashboard/src/utils/force-layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/layerStats.ts": [],
+    ".opencode/packages/dashboard/src/utils/layout.ts": [
+      ".opencode/packages/dashboard/src/utils/elk-layout.ts"
+    ],
+    ".opencode/packages/dashboard/src/utils/layout.worker.ts": [],
+    ".opencode/packages/dashboard/src/utils/louvain.ts": [],
+    ".opencode/packages/dashboard/src/vite-env.d.ts": [],
+    ".opencode/packages/dashboard/tsconfig.app.json": [],
+    ".opencode/packages/dashboard/tsconfig.json": [],
+    ".opencode/packages/dashboard/vite.config.demo.ts": [],
+    ".opencode/packages/dashboard/vite.config.ts": [
+      ".opencode/packages/core/src/staleness.ts"
+    ],
+    ".opencode/packages/tree-sitter-dart-wasm/BUILD.md": [],
+    ".opencode/packages/tree-sitter-dart-wasm/tree-sitter-dart.wasm": [],
+    ".opencode/packages/tree-sitter-swift-wasm/.swift-grammar-pin": [],
+    ".opencode/packages/tree-sitter-swift-wasm/BUILD.md": [],
+    ".opencode/packages/tree-sitter-swift-wasm/tree-sitter-swift.wasm": [],
+    ".opencode/packages/viewer/README.md": [],
+    ".opencode/packages/viewer/bin/viewer.mjs": [],
+    ".opencode/packages/viewer/build.mjs": [],
+    ".opencode/pnpm-workspace.yaml": [],
+    ".opencode/skills/openspec-apply-change/SKILL.md": [],
+    ".opencode/skills/openspec-archive-change/SKILL.md": [],
+    ".opencode/skills/openspec-explore/SKILL.md": [],
+    ".opencode/skills/openspec-propose/SKILL.md": [],
+    ".opencode/skills/openspec-sync-specs/SKILL.md": [],
+    ".opencode/skills/openspec-update-change/SKILL.md": [],
+    ".opencode/skills/understand-chat/SKILL.md": [],
+    ".opencode/skills/understand-dashboard/SKILL.md": [],
+    ".opencode/skills/understand-diff/SKILL.md": [],
+    ".opencode/skills/understand-domain/SKILL.md": [],
+    ".opencode/skills/understand-domain/extract-domain-context.py": [],
+    ".opencode/skills/understand-explain/SKILL.md": [],
+    ".opencode/skills/understand-figma/SKILL.md": [],
+    ".opencode/skills/understand-figma/figma-merge.mjs": [],
+    ".opencode/skills/understand-figma/figma-scan.mjs": [],
+    ".opencode/skills/understand-knowledge/SKILL.md": [],
+    ".opencode/skills/understand-knowledge/merge-knowledge-graph.py": [],
+    ".opencode/skills/understand-knowledge/parse-knowledge-base.py": [],
+    ".opencode/skills/understand-onboard/SKILL.md": [],
+    ".opencode/skills/understand/SKILL.md": [],
+    ".opencode/skills/understand/build-fingerprints.mjs": [],
+    ".opencode/skills/understand/compute-batches.mjs": [],
+    ".opencode/skills/understand/extract-import-map.mjs": [],
+    ".opencode/skills/understand/extract-structure-result.mjs": [],
+    ".opencode/skills/understand/extract-structure.mjs": [
+      ".opencode/skills/understand/extract-structure-result.mjs"
+    ],
+    ".opencode/skills/understand/frameworks/django.md": [],
+    ".opencode/skills/understand/frameworks/express.md": [],
+    ".opencode/skills/understand/frameworks/fastapi.md": [],
+    ".opencode/skills/understand/frameworks/flask.md": [],
+    ".opencode/skills/understand/frameworks/gin.md": [],
+    ".opencode/skills/understand/frameworks/nextjs.md": [],
+    ".opencode/skills/understand/frameworks/rails.md": [],
+    ".opencode/skills/understand/frameworks/react.md": [],
+    ".opencode/skills/understand/frameworks/spring.md": [],
+    ".opencode/skills/understand/frameworks/vue.md": [],
+    ".opencode/skills/understand/generate-ignore.mjs": [],
+    ".opencode/skills/understand/languages/cpp.md": [],
+    ".opencode/skills/understand/languages/csharp.md": [],
+    ".opencode/skills/understand/languages/css.md": [],
+    ".opencode/skills/understand/languages/dockerfile.md": [],
+    ".opencode/skills/understand/languages/go.md": [],
+    ".opencode/skills/understand/languages/graphql.md": [],
+    ".opencode/skills/understand/languages/html.md": [],
+    ".opencode/skills/understand/languages/java.md": [],
+    ".opencode/skills/understand/languages/javascript.md": [],
+    ".opencode/skills/understand/languages/json.md": [],
+    ".opencode/skills/understand/languages/kotlin.md": [],
+    ".opencode/skills/understand/languages/markdown.md": [],
+    ".opencode/skills/understand/languages/php.md": [],
+    ".opencode/skills/understand/languages/protobuf.md": [],
+    ".opencode/skills/understand/languages/python.md": [],
+    ".opencode/skills/understand/languages/ruby.md": [],
+    ".opencode/skills/understand/languages/rust.md": [],
+    ".opencode/skills/understand/languages/scala.md": [],
+    ".opencode/skills/understand/languages/shell.md": [],
+    ".opencode/skills/understand/languages/sql.md": [],
+    ".opencode/skills/understand/languages/swift.md": [],
+    ".opencode/skills/understand/languages/terraform.md": [],
+    ".opencode/skills/understand/languages/typescript.md": [],
+    ".opencode/skills/understand/languages/yaml.md": [],
+    ".opencode/skills/understand/locales/en.md": [],
+    ".opencode/skills/understand/locales/ja.md": [],
+    ".opencode/skills/understand/locales/ko.md": [],
+    ".opencode/skills/understand/locales/ru.md": [],
+    ".opencode/skills/understand/locales/zh-TW.md": [],
+    ".opencode/skills/understand/locales/zh.md": [],
+    ".opencode/skills/understand/merge-batch-graphs.py": [],
+    ".opencode/skills/understand/merge-subdomain-graphs.py": [],
+    ".opencode/skills/understand/scan-project.mjs": [],
+    "AGENTS.md": [],
+    "CLAUDE.md": [],
+    "README.md": [],
+    "backend/Dockerfile": [],
+    "backend/alembic.ini": [],
+    "backend/alembic/README": [],
+    "backend/alembic/env.py": [
+      "backend/app/core/config.py",
+      "backend/app/core/database.py"
+    ],
+    "backend/alembic/script.py.mako": [],
+    "backend/alembic/versions/ce3e0c013c1f_initial_migration.py": [],
+    "backend/app.db": [],
+    "backend/app/api/__init__.py": [],
+    "backend/app/api/router.py": [
+      "backend/app/api/v1/endpoints/__init__.py",
+      "backend/app/api/v1/endpoints/health.py"
+    ],
+    "backend/app/api/v1/__init__.py": [],
+    "backend/app/api/v1/endpoints/__init__.py": [],
+    "backend/app/api/v1/endpoints/health.py": [],
+    "backend/app/core/__init__.py": [],
+    "backend/app/core/config.py": [],
+    "backend/app/core/database.py": [
+      "backend/app/core/config.py"
+    ],
+    "backend/app/core/security.py": [
+      "backend/app/core/config.py"
+    ],
+    "backend/app/main.py": [
+      "backend/app/api/router.py",
+      "backend/app/core/config.py"
+    ],
+    "backend/docker-entrypoint.sh": [],
+    "backend/pytest.ini": [],
+    "backend/requirements.txt": [],
+    "backend/tests/__init__.py": [],
+    "backend/tests/conftest.py": [
+      "backend/app/core/config.py",
+      "backend/app/core/database.py",
+      "backend/app/main.py"
+    ],
+    "backend/tests/test_api_cors.py": [],
+    "backend/tests/test_api_errors.py": [],
+    "backend/tests/test_api_health.py": [],
+    "backend/tests/test_config.py": [
+      "backend/app/core/config.py"
+    ],
+    "backend/tests/test_database.py": [
+      "backend/app/core/config.py",
+      "backend/app/core/database.py"
+    ],
+    "docker-compose.yml": [],
+    "frontend/Dockerfile": [],
+    "frontend/index.html": [],
+    "frontend/package.json": [],
+    "frontend/src/App.vue": [],
+    "frontend/src/__tests__/__init__.ts": [],
+    "frontend/src/__tests__/components/App.spec.ts": [
+      "frontend/src/App.vue"
+    ],
+    "frontend/src/__tests__/router/index.spec.ts": [],
+    "frontend/src/__tests__/services/api.spec.ts": [],
+    "frontend/src/__tests__/setup.ts": [],
+    "frontend/src/__tests__/stores/theme.spec.ts": [
+      "frontend/src/stores/theme.ts"
+    ],
+    "frontend/src/main.ts": [
+      "frontend/src/App.vue",
+      "frontend/src/plugins/vuetify.ts",
+      "frontend/src/router/index.ts"
+    ],
+    "frontend/src/plugins/vuetify.ts": [],
+    "frontend/src/router/index.ts": [
+      "frontend/src/App.vue"
+    ],
+    "frontend/src/services/api.ts": [],
+    "frontend/src/stores/theme.ts": [],
+    "frontend/src/vite-env.d.ts": [],
+    "frontend/tsconfig.json": [],
+    "frontend/tsconfig.node.json": [],
+    "frontend/vite.config.ts": [],
+    "frontend/vitest.config.ts": [
+      "frontend/vite.config.ts"
+    ],
+    "openspec/changes/add-tests-for-all-features/.openspec.yaml": [],
+    "openspec/changes/add-tests-for-all-features/design.md": [],
+    "openspec/changes/add-tests-for-all-features/proposal.md": [],
+    "openspec/changes/add-tests-for-all-features/specs/backend-api-integration-tests/spec.md": [],
+    "openspec/changes/add-tests-for-all-features/specs/backend-unit-tests/spec.md": [],
+    "openspec/changes/add-tests-for-all-features/specs/ci-test-integration/spec.md": [],
+    "openspec/changes/add-tests-for-all-features/specs/frontend-component-tests/spec.md": [],
+    "openspec/changes/add-tests-for-all-features/specs/frontend-router-tests/spec.md": [],
+    "openspec/changes/add-tests-for-all-features/specs/frontend-state-management-tests/spec.md": [],
+    "openspec/changes/add-tests-for-all-features/tasks.md": [],
+    "openspec/changes/archive/2026-07-23-fix-alembic-configuration/.openspec.yaml": [],
+    "openspec/changes/archive/2026-07-23-fix-alembic-configuration/design.md": [],
+    "openspec/changes/archive/2026-07-23-fix-alembic-configuration/proposal.md": [],
+    "openspec/changes/archive/2026-07-23-fix-alembic-configuration/specs/alembic-container-setup/spec.md": [],
+    "openspec/changes/archive/2026-07-23-fix-alembic-configuration/tasks.md": [],
+    "openspec/changes/enhance-fastapi-backend/.openspec.yaml": [],
+    "openspec/changes/enhance-fastapi-backend/design.md": [],
+    "openspec/changes/enhance-fastapi-backend/proposal.md": [],
+    "openspec/changes/enhance-fastapi-backend/specs/alembic-migrations/spec.md": [],
+    "openspec/changes/enhance-fastapi-backend/specs/api-versioning/spec.md": [],
+    "openspec/changes/enhance-fastapi-backend/specs/core-config/spec.md": [],
+    "openspec/changes/enhance-fastapi-backend/specs/cors-middleware/spec.md": [],
+    "openspec/changes/enhance-fastapi-backend/specs/database-layer/spec.md": [],
+    "openspec/changes/enhance-fastapi-backend/specs/error-handling/spec.md": [],
+    "openspec/changes/enhance-fastapi-backend/tasks.md": [],
+    "openspec/changes/fix-pinia-typescript-conflict/.openspec.yaml": [],
+    "openspec/changes/fix-pinia-typescript-conflict/design.md": [],
+    "openspec/changes/fix-pinia-typescript-conflict/proposal.md": [],
+    "openspec/changes/fix-pinia-typescript-conflict/specs/typescript-version/spec.md": [],
+    "openspec/changes/fix-pinia-typescript-conflict/tasks.md": [],
+    "openspec/changes/setup-project-skeleton/.openspec.yaml": [],
+    "openspec/changes/setup-project-skeleton/design.md": [],
+    "openspec/changes/setup-project-skeleton/proposal.md": [],
+    "openspec/changes/setup-project-skeleton/specs/backend-service/spec.md": [],
+    "openspec/changes/setup-project-skeleton/specs/docker-orchestration/spec.md": [],
+    "openspec/changes/setup-project-skeleton/specs/frontend-app/spec.md": [],
+    "openspec/changes/setup-project-skeleton/tasks.md": [],
+    "openspec/config.yaml": [],
+    "openwiki/.last-update.json": [],
+    "openwiki/INSTRUCTIONS.md": [],
+    "openwiki/backend-service.md": [],
+    "openwiki/docker-orchestration.md": [],
+    "openwiki/frontend-app.md": [],
+    "openwiki/index.md": [],
+    "openwiki/quickstart.md": [],
+    "prompts.md": [],
+    "setup.md": []
+  }
+}
